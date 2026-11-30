@@ -1,5 +1,13 @@
 # 12. Registro de Cambios (Changelog) - Director Consulting Group
 
+## Versión 3.3.0 (2026-11-30) - Arquitectura y Optimización Integral para Motores de Búsqueda (SEO)
+- **Autor:** Equipo de Arquitectura e Ingeniería Web.
+- **Entregables:**
+  - Implementación de `public/robots.txt` y mapa del sitio XML `public/sitemap.xml` con enriquecimiento de metadatos de imágenes según estándar Google Image Sitemap.
+  - Reestructuración de etiquetas `<head>`: título estratégico con palabras clave de manufactura y turnaround, meta descripción persuasiva de 155 caracteres, canonical tag y geo-targeting regional (`MX-NLE`, Monterrey).
+  - Marcado estructurado Schema.org JSON-LD con arquitectura multi-entidad (`WebSite`, `ProfessionalService` / `Organization`, `BreadcrumbList`, y `FAQPage` para rich snippets en Google).
+  - Optimización de Core Web Vitals: precarga de isotipo y carga eager con `fetchpriority="high"` en la imagen principal de la celda robótica (`IMG-001`).
+
 ## Versión 3.2.0 (2026-11-30) - Integración del Logotipo Oficial de Director Consulting Group
 - **Autor:** Equipo de Arquitectura e Ingeniería Web.
 - **Entregables:**

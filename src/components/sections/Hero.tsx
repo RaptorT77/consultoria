@@ -96,10 +96,11 @@ export const Hero: React.FC = () => {
               <div className="relative rounded-sm overflow-hidden shadow-2xl border border-[#333333] bg-[#0A0A0A] group">
                 <TraceableImage
                   src="/images/optimized/hero_robot_cell.png"
-                  alt="Celda robótica automatizada de maquinado y prensado industrial"
+                  alt="Celda robótica automatizada de maquinado y prensado industrial con control de tiempo de ciclo - Director Consulting Group"
                   traceId="IMG-001"
                   sourcePage="PDF Pág. 1"
                   showTraceBadge={true}
+                  loading="eager"
                   className="w-full h-auto object-cover aspect-[4/3] sm:aspect-[16/10] lg:aspect-[4/3] xl:aspect-[16/10] group-hover:scale-105 transition-transform duration-700"
                 />
 

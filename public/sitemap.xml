@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://raptort77.github.io/consultoria/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://raptort77.github.io/consultoria/images/brand/logo_stacked.png</image:loc>
+      <image:title>Logotipo Oficial Director Consulting Group</image:title>
+      <image:caption>Firma de consultoría en ingeniería multidisciplinaria, turnaround industrial y mejora de desempeño garantizado.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://raptort77.github.io/consultoria/images/optimized/hero_robot_cell.png</image:loc>
+      <image:title>Celda Robótica y Automatización de Manufactura</image:title>
+      <image:caption>Integración y optimización de celdas de manufactura con control de tiempo de ciclo y cero colisiones.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://raptort77.github.io/consultoria/images/optimized/productivity_chart_weekly.png</image:loc>
+      <image:title>Recuperación de Productividad Semanal en Línea de Producción</image:title>
+      <image:caption>Evolución operativa documentada de 769 a 1,536 piezas semanales (+100% recuperación tras paros técnicos).</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://raptort77.github.io/consultoria/images/optimized/case_vw_linea7_antes_hoy.png</image:loc>
+      <image:title>Caso de Éxito Línea 7 Volkswagen Antes y Después</image:title>
+      <image:caption>Turnaround operativo con incremento del 35% en productividad diaria y estabilización de celdas robóticas.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://raptort77.github.io/consultoria/images/optimized/case_dashboard_oee_realtime.png</image:loc>
+      <image:title>Dashboard SCADA y OEE en Tiempo Real</image:title>
+      <image:caption>Monitoreo continuo de Overall Equipment Effectiveness y disponibilidad operativa a pie de máquina.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://raptort77.github.io/consultoria/images/optimized/service_consultoria_admin.png</image:loc>
+      <image:title>Consultoría Administrativa y Analítica vs KPIs</image:title>
+      <image:caption>Six Sigma, TPM, Lean Manufacturing y dirección de proyectos PMI.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://raptort77.github.io/consultoria/images/optimized/service_automatizacion_robotica.png</image:loc>
+      <image:title>Automatización, Robótica Industrial y Control Eléctrico</image:title>
+      <image:caption>Programación de PLC, robots industriales, visión artificial y Digital Twin.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://raptort77.github.io/consultoria/images/optimized/service_diseno_mecanico_cad.png</image:loc>
+      <image:title>Diseño Mecánico y Optimización CAD / CAE</image:title>
+      <image:caption>Rediseño de dispositivos de ensamble, cunas, herramentales y simulación estructural.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://raptort77.github.io/consultoria/images/optimized/service_mantenimiento_industrial_tpm.png</image:loc>
+      <image:title>Mantenimiento Industrial TPM y Soporte Técnico</image:title>
+      <image:caption>Suministro de personal técnico especializado 24/7 en México y Estados Unidos.</image:caption>
+    </image:image>
+  </url>
+</urlset>

@@ -5,6 +5,15 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [3.3.0] - 2026-11-30
+
+### Added
+- **Full-Stack Search Engine Optimization (SEO Architecture):**
+  - **Technical SEO:** Generated clean `public/robots.txt` and XML sitemap `public/sitemap.xml` with Google image metadata schema for all critical industrial assets.
+  - **On-Page SEO & Metadata:** Re-engineered `<head>` with primary Mexican industrial keywords (`Turnaround Industrial, Automatización y Consultoría en Manufactura México`), CTR-optimized meta description, canonical URL, geo-targeting tags (`MX-NLE`, Monterrey coordinates), OpenGraph, and Twitter Cards with absolute HTTPS preview assets.
+  - **Structured Data (Schema.org Graph):** Implemented multi-entity JSON-LD containing `WebSite`, `ProfessionalService` / `Organization` (regional hubs Monterrey, Puebla, Tijuana, contact points, offers), `BreadcrumbList` (site navigation structure), and `FAQPage` (4 rich questions and answers for Google Rich Snippets).
+  - **Core Web Vitals:** Preload directives for brand logo and `fetchpriority="high"` eager loading on Hero celda robótica image (`IMG-001`).
+
 ## [3.2.0] - 2026-11-30
 
 ### Added
