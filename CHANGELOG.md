@@ -5,6 +5,18 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [2.0.0] - 2026-11-30
+
+### Changed
+- **Visual Design & Typography Overhaul (Xosol Reference Alignment):**
+  - Upgraded font family to Google Fonts `Work Sans` across all headings, body text, buttons, navigation, and modal dialogues.
+  - Implemented exact color palette inspired by Xosol Leadership: Midnight Navy (`#051934`), Industrial Orange (`#F36F21`), and Cool Smoke Surface (`#F2F5F8`).
+  - Standardized container width to `1170px` (`max-w-xosol`), matching Xosol's exact desktop layout.
+  - Restructured Leadership Directory cards into two organizational tiers (*Dirección Ejecutiva y de Operaciones* and *Especialistas en Calidad, Materiales y Marco Jurídico*) with 4:5 portrait aspect ratio, hover image zoom, orange top accent bar, and explicit `Leer Biografía →` action links.
+  - Redesigned Biography Modal with asymmetric 5/7 column layout (left: 41.7% portrait photo; right: 58.3% technical biography, credentials, and PDF source attribution).
+  - Modernized Hero, Credibility Bar, Services Grid, Turnaround Methodology, and Contact Form with sharp geometry, crisp borders, and full mobile/tablet responsive behavior.
+  - 100% of textual content, biographical details, and metrics preserved without alteration from source PDF.
+
 ## [1.0.0] - 2026-11-30
 
 ### Added

@@ -15,7 +15,7 @@ export const App: React.FC = () => {
   return (
     <div className="min-h-screen flex flex-col bg-white text-brand-navy font-sans">
       {/* Top Utility Bar */}
-      <div className="bg-brand-navy border-b border-brand-steel/40 text-gray-300 py-1 px-4 text-xs">
+      <div className="bg-[#051934] border-b border-white/10 text-gray-300 py-1.5 px-4 text-xs">
         <div className="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-1">
           <div className="flex items-center gap-2">
             <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse" />

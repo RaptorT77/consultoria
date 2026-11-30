@@ -2,28 +2,72 @@
 @tailwind components;
 @tailwind utilities;
 
+:root {
+  --color-primary: #051934;
+  --color-accent: #F36F21;
+  --color-secondary: #1F4E79;
+  --color-surface: #FFFFFF;
+  --color-surface-alt: #F2F5F8;
+  --color-text-primary: #051934;
+  --color-text-body: #3B3735;
+  --color-text-muted: #5A6472;
+  --color-border: #E2E8F0;
+}
+
 @layer base {
   html {
     scroll-behavior: smooth;
-    font-family: 'Work Sans', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+    font-family: 'Work Sans', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    color: var(--color-text-body);
   }
 
   body {
-    @apply text-slate-900 bg-white;
+    @apply bg-white text-slate-900 antialiased;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    color: var(--color-text-primary);
+    font-family: 'Work Sans', system-ui, sans-serif;
   }
 }
 
-/* Xosol-inspired executive card and block accents */
-.executive-card {
-  @apply bg-white border border-slate-200/90 rounded-sm shadow-sm transition-all duration-300;
-}
-
-.executive-card:hover {
-  @apply shadow-md border-brand-steel/40 -translate-y-1;
-}
-
+/* Xosol-inspired card and orange accent components */
 .orange-accent-bar {
-  @apply h-1 w-12 bg-brand-orange mb-3;
+  width: 48px;
+  height: 4px;
+  background-color: var(--color-accent);
+  margin-bottom: 1rem;
+}
+
+.xosol-card {
+  background-color: #FFFFFF;
+  border: 1px solid var(--color-border);
+  border-radius: 2px;
+  transition: all 0.3s ease-in-out;
+}
+
+.xosol-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 24px -4px rgba(5, 25, 52, 0.08);
+  border-color: rgba(31, 78, 121, 0.35);
+}
+
+.xosol-card-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.9375rem;
+  font-weight: 600;
+  color: var(--color-text-primary);
+  transition: color 0.2s ease, transform 0.2s ease;
+}
+
+.xosol-card-link:hover {
+  color: var(--color-accent);
+}
+
+.xosol-card-link:hover svg {
+  transform: translateX(4px);
 }
 
 @keyframes fadeIn {
