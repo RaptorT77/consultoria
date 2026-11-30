@@ -132,7 +132,7 @@ export const CredibilityBar: React.FC = () => {
             {CLIENT_REFERENCES.map((c) => (
               <div
                 key={c.name}
-                className="p-2.5 rounded-lg bg-white border border-slate-200/90 text-center hover:border-brand-steel transition-colors shadow-2xs"
+                className="p-2.5 rounded-lg bg-white border border-slate-200/90 text-center hover:border-brand-steel transition-colors shadow-sm"
               >
                 <div className="font-semibold text-brand-navy text-xs truncate" title={c.name}>
                   {c.name}

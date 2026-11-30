@@ -17,7 +17,8 @@ export default {
         }
       },
       fontFamily: {
-        sans: ['Inter', 'system-ui', '-apple-system', 'sans-serif'],
+        sans: ['"Work Sans"', 'system-ui', '-apple-system', 'sans-serif'],
+        display: ['"Work Sans"', 'sans-serif'],
       }
     },
   },

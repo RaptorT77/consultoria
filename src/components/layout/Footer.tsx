@@ -11,7 +11,7 @@ export const Footer: React.FC = () => {
           {/* Column 1: Brand & Identity */}
           <div className="space-y-4">
             <div className="flex items-center gap-3">
-              <div className="w-9 h-9 rounded bg-white/10 border border-white/20 flex items-center justify-center p-1">
+              <div className="w-9 h-9 rounded-sm bg-white/10 border border-white/20 flex items-center justify-center p-1">
                 <svg viewBox="0 0 40 40" className="w-full h-full fill-none">
                   <circle cx="20" cy="20" r="14" stroke="#FFFFFF" strokeWidth="2.5" />
                   <path d="M14 20h12M20 14v12" stroke="#E8721C" strokeWidth="3" strokeLinecap="round" />
@@ -19,7 +19,7 @@ export const Footer: React.FC = () => {
               </div>
               <span className="font-bold text-lg tracking-tight">Director Consulting Group</span>
             </div>
-            <p className="text-xs text-gray-300 font-mono bg-white/5 p-2 rounded border border-white/10">
+            <p className="text-[11px] text-gray-300 font-mono bg-white/5 p-2 rounded-sm border border-white/10">
               {SITE_METADATA.logoPlaceholder}
             </p>
             <p className="text-sm text-gray-300 leading-relaxed">
@@ -33,37 +33,38 @@ export const Footer: React.FC = () => {
 
           {/* Column 2: Core Engineering Services */}
           <div className="space-y-4">
-            <h4 className="text-sm font-semibold tracking-wider text-brand-orange uppercase">
+            <div className="h-0.5 w-8 bg-brand-orange" />
+            <h4 className="text-xs font-bold tracking-widest text-brand-orange uppercase">
               Especialidades Industriales
             </h4>
             <ul className="space-y-2.5 text-sm text-gray-300">
               <li>
-                <a href="#servicios" className="hover:text-white transition-colors">
+                <a href="#servicios" className="hover:text-brand-orange transition-colors">
                   Consultoría Administrativa & Analítica vs KPIs
                 </a>
               </li>
               <li>
-                <a href="#servicios" className="hover:text-white transition-colors">
+                <a href="#servicios" className="hover:text-brand-orange transition-colors">
                   Automatización, Robótica & PLC
                 </a>
               </li>
               <li>
-                <a href="#servicios" className="hover:text-white transition-colors">
+                <a href="#servicios" className="hover:text-brand-orange transition-colors">
                   Diseño Mecánico CAD 3D & Simulación
                 </a>
               </li>
               <li>
-                <a href="#servicios" className="hover:text-white transition-colors">
+                <a href="#servicios" className="hover:text-brand-orange transition-colors">
                   Mantenimiento Industrial TPM 24/7
                 </a>
               </li>
               <li>
-                <a href="#metodologia" className="hover:text-white transition-colors">
+                <a href="#metodologia" className="hover:text-brand-orange transition-colors">
                   Programa Turnaround Pie de Máquina
                 </a>
               </li>
               <li>
-                <a href="#casos-de-exito" className="hover:text-white transition-colors">
+                <a href="#casos-de-exito" className="hover:text-brand-orange transition-colors">
                   Monitoreo OEE y SCADA en Tiempo Real
                 </a>
               </li>
@@ -72,29 +73,30 @@ export const Footer: React.FC = () => {
 
           {/* Column 3: Regional Hubs & Operational Hotlines */}
           <div className="space-y-4">
-            <h4 className="text-sm font-semibold tracking-wider text-brand-orange uppercase">
+            <div className="h-0.5 w-8 bg-brand-orange" />
+            <h4 className="text-xs font-bold tracking-widest text-brand-orange uppercase">
               Presencia y Cobertura
             </h4>
-            <div className="space-y-3 text-sm text-gray-300">
+            <div className="space-y-3.5 text-sm text-gray-300">
               <div className="flex items-start gap-2.5">
                 <MapPin className="w-4 h-4 text-brand-orange shrink-0 mt-0.5" />
                 <div>
                   <strong className="text-white block">Monterrey, N.L., México</strong>
-                  <span className="text-xs text-gray-400">Tel: +52 81 1692 9019</span>
+                  <span className="text-xs text-gray-400 font-mono">Tel: +52 81 1692 9019</span>
                 </div>
               </div>
               <div className="flex items-start gap-2.5">
                 <MapPin className="w-4 h-4 text-brand-orange shrink-0 mt-0.5" />
                 <div>
                   <strong className="text-white block">Puebla, México</strong>
-                  <span className="text-xs text-gray-400">Tel: +52 222 789 6404</span>
+                  <span className="text-xs text-gray-400 font-mono">Tel: +52 222 789 6404</span>
                 </div>
               </div>
               <div className="flex items-start gap-2.5">
                 <MapPin className="w-4 h-4 text-brand-orange shrink-0 mt-0.5" />
                 <div>
                   <strong className="text-white block">Tijuana, B.C., México</strong>
-                  <span className="text-xs text-gray-400">{SITE_METADATA.contacts.corporatePhonePlaceholder}</span>
+                  <span className="text-xs text-gray-400 font-mono">{SITE_METADATA.contacts.corporatePhonePlaceholder}</span>
                 </div>
               </div>
               <div className="flex items-center gap-2.5 pt-1 text-xs text-brand-smoke font-medium">
@@ -106,7 +108,8 @@ export const Footer: React.FC = () => {
 
           {/* Column 4: Documented Contacts & Governance */}
           <div className="space-y-4">
-            <h4 className="text-sm font-semibold tracking-wider text-brand-orange uppercase">
+            <div className="h-0.5 w-8 bg-brand-orange" />
+            <h4 className="text-xs font-bold tracking-widest text-brand-orange uppercase">
               Enlaces y Trazabilidad
             </h4>
             <ul className="space-y-2.5 text-sm text-gray-300">
@@ -124,13 +127,13 @@ export const Footer: React.FC = () => {
               </li>
               <li className="flex items-center gap-2">
                 <Phone className="w-4 h-4 text-gray-400 shrink-0" />
-                <span>81-1692-9019</span>
+                <span className="font-mono">81-1692-9019</span>
               </li>
             </ul>
 
             <div className="pt-2">
               <span className="text-xs text-gray-400 block mb-1">Redes Sociales Institucionales:</span>
-              <p className="text-xs text-gray-300 font-mono bg-white/5 px-2 py-1.5 rounded border border-white/10">
+              <p className="text-xs text-gray-300 font-mono bg-white/5 px-2 py-1.5 rounded-sm border border-white/10">
                 [Insertar enlaces oficiales autorizados desde el PDF]
               </p>
             </div>
@@ -142,7 +145,7 @@ export const Footer: React.FC = () => {
           <div>
             &copy; {new Date().getFullYear()} Director Consulting Group. Todos los derechos reservados.
           </div>
-          <div className="flex items-center gap-6">
+          <div className="flex flex-wrap items-center gap-6">
             <span className="text-gray-300">
               Aviso de Privacidad: <span className="font-mono text-gray-400">[Agregar texto legal desde el documento]</span>
             </span>
