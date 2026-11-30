@@ -1,5 +1,16 @@
 # 12. Registro de Cambios (Changelog) - Director Consulting Group
 
+## Versión 3.1.0 (2026-11-30) - Desagregación y Organización Armoniosa de Logotipos de Clientes
+- **Autor:** Equipo de Arquitectura e Ingeniería Web.
+- **Referencia Documental:** PDF `20261112_JI&FIX OEM Manufacturing Solutions.pdf` (Pág. 2, `IMG-003`).
+- **Entregables:**
+  - Extracción individual de alta precisión y sin distorsión de cada uno de los logotipos contenidos en el mosaico escaneado original.
+  - Preservación 100% íntegra de colores corporativos originales, proporciones geométricas y textos de marcas (sin alteración cromática, invención de íconos ni eliminación).
+  - Creación de un catálogo visual interactivo de 40+ activos de marca (`public/images/logos/manifest.json` y `public/logos_catalog.html`).
+  - Rediseño de la sección de Clientes en `CredibilityBar.tsx`: cuadrícula adaptable responsiva con tarjetas individuales limpias, micro-interacción al hover (`hover:border-brand-orange hover:-translate-y-0.5`), y filtros por categoría (*Todos*, *Automotriz OEM*, *Tier 1 / Proveedores*, *Industrial y Alimentos*, *Sector Público e Infraestructura*).
+  - Implementación de un visor colapsable para inspección del mosaico documental completo original (`IMG-003 | PDF Pág. 2`) asegurando 100% de trazabilidad de auditoría.
+  - Cobertura de pruebas unitarias (`tests/unit/traceability.test.ts`) para validar la existencia física de cada logotipo en disco.
+
 ## Versión 3.0.0 (2026-11-30) - Alineación Visual con Referencia HCAA (https://www.hcaa.com.mx/)
 - **Autor:** Equipo de Arquitectura e Ingeniería Web.
 - **Referencia Visual:** `https://www.hcaa.com.mx/` (Hoja de estilo `style.css`).

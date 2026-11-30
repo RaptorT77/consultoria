@@ -11,7 +11,9 @@ export interface ServiceItem {
 
 export interface ClientReference {
   name: string;
-  category: 'Automotriz OEM' | 'Tier 1 / Proveedores' | 'Industrial y Alimentos' | 'Institución Técnica';
+  category: 'Automotriz OEM' | 'Tier 1 / Proveedores' | 'Industrial y Alimentos' | 'Sector Público e Infraestructura' | 'Certificaciones Técnicas' | string;
+  note?: string;
+  logoImage?: string;
 }
 
 export interface TeamMember {

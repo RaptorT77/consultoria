@@ -5,6 +5,17 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [3.1.0] - 2026-11-30
+
+### Added
+- **Disaggregated Client & Partner Logo Grid (`IMG-003 | PDF Pág. 2`):**
+  - High-precision segmentation of the composite client reference mosaic into individual corporate brand assets (`public/images/logos/`).
+  - Preserved 100% of original brand colors, wordmarks, and geometric integrity with zero invention or modification.
+  - Interactive category filtering with real-time counters: *Todos* (40+ marcas), *Automotriz OEM*, *Tier 1 / Proveedores*, *Industrial y Alimentos*, and *Sector Público e Infraestructura*.
+  - Clean executive card design: crisp white surfaces, `#E5E5E5` borders, smooth hover elevation (`-translate-y-0.5`), and `#FE3800` accent borders.
+  - Collapsible traceability viewer allowing instantaneous comparison with the authorized original composite scan (`IMG-003 | PDF Pág. 2`).
+  - Automated test coverage in `tests/unit/traceability.test.ts` verifying the physical existence of every single client logo asset on disk.
+
 ## [3.0.0] - 2026-11-30
 
 ### Changed

@@ -1,0 +1,378 @@
+[
+  {
+    "id": "bimbo",
+    "name": "Grupo Bimbo",
+    "category": "Industrial y Alimentos",
+    "filename": "images/logos/logo_bimbo.png",
+    "width": 505,
+    "height": 159
+  },
+  {
+    "id": "ascendum_volvo",
+    "name": "Ascendum / Volvo",
+    "category": "Automotriz y Equipo Pesado",
+    "filename": "images/logos/logo_ascendum_volvo.png",
+    "width": 269,
+    "height": 149
+  },
+  {
+    "id": "planta_industrial",
+    "name": "Instalación de Manufactura Continua",
+    "category": "Industrial y Alimentos",
+    "filename": "images/logos/logo_planta_industrial.png",
+    "width": 280,
+    "height": 154
+  },
+  {
+    "id": "vidrio_industrial",
+    "name": "Procesamiento Térmico y Vidrio",
+    "category": "Industrial y Alimentos",
+    "filename": "images/logos/logo_vidrio_industrial.png",
+    "width": 240,
+    "height": 135
+  },
+  {
+    "id": "sacmex",
+    "name": "SACMEX",
+    "category": "Sector Público e Infraestructura",
+    "filename": "images/logos/logo_sacmex.png",
+    "width": 146,
+    "height": 146
+  },
+  {
+    "id": "forza_steel",
+    "name": "Forza Steel",
+    "category": "Tier 1 / Proveedores",
+    "filename": "images/logos/logo_forza_steel.png",
+    "width": 188,
+    "height": 52
+  },
+  {
+    "id": "schneider_electric",
+    "name": "Schneider Electric",
+    "category": "Industrial y Alimentos",
+    "filename": "images/logos/logo_schneider_electric.png",
+    "width": 264,
+    "height": 90
+  },
+  {
+    "id": "thermo_fisher",
+    "name": "Thermo Fisher Scientific",
+    "category": "Industrial y Alimentos",
+    "filename": "images/logos/logo_thermo_fisher.png",
+    "width": 312,
+    "height": 75
+  },
+  {
+    "id": "eurochem",
+    "name": "Eurochem",
+    "category": "Industrial y Alimentos",
+    "filename": "images/logos/logo_eurochem.png",
+    "width": 206,
+    "height": 58
+  },
+  {
+    "id": "grupo_modelo",
+    "name": "Grupo Modelo México",
+    "category": "Industrial y Alimentos",
+    "filename": "images/logos/logo_grupo_modelo.png",
+    "width": 192,
+    "height": 154
+  },
+  {
+    "id": "cdmx",
+    "name": "Gobierno de la Ciudad de México",
+    "category": "Sector Público e Infraestructura",
+    "filename": "images/logos/logo_cdmx.png",
+    "width": 388,
+    "height": 90
+  },
+  {
+    "id": "panasonic",
+    "name": "Panasonic",
+    "category": "Industrial y Alimentos",
+    "filename": "images/logos/logo_panasonic.png",
+    "width": 283,
+    "height": 52
+  },
+  {
+    "id": "agrichem",
+    "name": "Agrichem",
+    "category": "Industrial y Alimentos",
+    "filename": "images/logos/logo_agrichem.png",
+    "width": 217,
+    "height": 108
+  },
+  {
+    "id": "fago",
+    "name": "Fago",
+    "category": "Industrial y Alimentos",
+    "filename": "images/logos/logo_fago.png",
+    "width": 216,
+    "height": 136
+  },
+  {
+    "id": "owens_illinois",
+    "name": "Owens-Illinois (O-I)",
+    "category": "Industrial y Alimentos",
+    "filename": "images/logos/logo_owens_illinois.png",
+    "width": 222,
+    "height": 141
+  },
+  {
+    "id": "imss",
+    "name": "IMSS",
+    "category": "Sector Público e Infraestructura",
+    "filename": "images/logos/logo_imss.png",
+    "width": 180,
+    "height": 128
+  },
+  {
+    "id": "planta_envases",
+    "name": "Línea de Envasado e Inspección",
+    "category": "Industrial y Alimentos",
+    "filename": "images/logos/logo_planta_envases.png",
+    "width": 297,
+    "height": 135
+  },
+  {
+    "id": "crown_packaging",
+    "name": "Crown Brand-Building Packaging",
+    "category": "Industrial y Alimentos",
+    "filename": "images/logos/logo_crown_packaging.png",
+    "width": 389,
+    "height": 130
+  },
+  {
+    "id": "mattel",
+    "name": "Mattel",
+    "category": "Industrial y Alimentos",
+    "filename": "images/logos/logo_mattel.png",
+    "width": 145,
+    "height": 146
+  },
+  {
+    "id": "moresa",
+    "name": "Moresa / Motores",
+    "category": "Tier 1 / Proveedores",
+    "filename": "images/logos/logo_moresa.png",
+    "width": 231,
+    "height": 148
+  },
+  {
+    "id": "acreditaciones_soldadura",
+    "name": "Acreditaciones de Soldadura (EWF / AWS / IIW)",
+    "category": "Certificaciones Técnicas",
+    "filename": "images/logos/logo_acreditaciones_soldadura.png",
+    "width": 362,
+    "height": 186
+  },
+  {
+    "id": "magna",
+    "name": "Magna",
+    "category": "Tier 1 / Proveedores",
+    "filename": "images/logos/logo_magna.png",
+    "width": 276,
+    "height": 51
+  },
+  {
+    "id": "ford",
+    "name": "Ford",
+    "category": "Automotriz OEM",
+    "filename": "images/logos/logo_ford.png",
+    "width": 278,
+    "height": 94
+  },
+  {
+    "id": "nissan",
+    "name": "Nissan",
+    "category": "Automotriz OEM",
+    "filename": "images/logos/logo_nissan.png",
+    "width": 206,
+    "height": 108
+  },
+  {
+    "id": "gestamp",
+    "name": "Gestamp",
+    "category": "Tier 1 / Proveedores",
+    "filename": "images/logos/logo_gestamp.png",
+    "width": 300,
+    "height": 57
+  },
+  {
+    "id": "peugeot",
+    "name": "Peugeot",
+    "category": "Automotriz OEM",
+    "filename": "images/logos/logo_peugeot.png",
+    "width": 146,
+    "height": 125
+  },
+  {
+    "id": "navistar",
+    "name": "Navistar",
+    "category": "Automotriz OEM",
+    "filename": "images/logos/logo_navistar.png",
+    "width": 268,
+    "height": 35
+  },
+  {
+    "id": "benteler",
+    "name": "Benteler",
+    "category": "Tier 1 / Proveedores",
+    "filename": "images/logos/logo_benteler.png",
+    "width": 311,
+    "height": 64
+  },
+  {
+    "id": "freightliner",
+    "name": "Freightliner",
+    "category": "Automotriz OEM",
+    "filename": "images/logos/logo_freightliner.png",
+    "width": 275,
+    "height": 48
+  },
+  {
+    "id": "julian_electric",
+    "name": "Julian Electric",
+    "category": "Tier 1 / Proveedores",
+    "filename": "images/logos/logo_julian_electric.png",
+    "width": 248,
+    "height": 46
+  },
+  {
+    "id": "kirchhoff",
+    "name": "Kirchhoff Automotive",
+    "category": "Tier 1 / Proveedores",
+    "filename": "images/logos/logo_kirchhoff.png",
+    "width": 292,
+    "height": 43
+  },
+  {
+    "id": "sl_corporation",
+    "name": "SL Corporation",
+    "category": "Tier 1 / Proveedores",
+    "filename": "images/logos/logo_sl_corporation.png",
+    "width": 182,
+    "height": 51
+  },
+  {
+    "id": "stellantis",
+    "name": "Stellantis",
+    "category": "Automotriz OEM",
+    "filename": "images/logos/logo_stellantis.png",
+    "width": 258,
+    "height": 46
+  },
+  {
+    "id": "cie_pemsa",
+    "name": "CIE Pemsa Celaya",
+    "category": "Tier 1 / Proveedores",
+    "filename": "images/logos/logo_cie_pemsa.png",
+    "width": 306,
+    "height": 92
+  },
+  {
+    "id": "volkswagen",
+    "name": "Volkswagen",
+    "category": "Automotriz OEM",
+    "filename": "images/logos/logo_volkswagen.png",
+    "width": 168,
+    "height": 138
+  },
+  {
+    "id": "kolbenschmidt_mark",
+    "name": "Kolbenschmidt",
+    "category": "Tier 1 / Proveedores",
+    "filename": "images/logos/logo_kolbenschmidt_mark.png",
+    "width": 253,
+    "height": 50
+  },
+  {
+    "id": "volkswagen_emblem",
+    "name": "Volkswagen Emblem",
+    "category": "Automotriz OEM",
+    "filename": "images/logos/logo_volkswagen_emblem.png",
+    "width": 246,
+    "height": 140
+  },
+  {
+    "id": "gestamp_wordmark",
+    "name": "Gestamp Automoción",
+    "category": "Tier 1 / Proveedores",
+    "filename": "images/logos/logo_gestamp_wordmark.png",
+    "width": 419,
+    "height": 65
+  },
+  {
+    "id": "actemium",
+    "name": "Actemium",
+    "category": "Tier 1 / Proveedores",
+    "filename": "images/logos/logo_actemium.png",
+    "width": 437,
+    "height": 73
+  },
+  {
+    "id": "foxconn",
+    "name": "Foxconn Baja California",
+    "category": "Tier 1 / Proveedores",
+    "filename": "images/logos/logo_foxconn.png",
+    "width": 520,
+    "height": 83
+  },
+  {
+    "id": "fft",
+    "name": "FFT Produktionssysteme",
+    "category": "Tier 1 / Proveedores",
+    "filename": "images/logos/logo_fft.png",
+    "width": 340,
+    "height": 94
+  },
+  {
+    "id": "smp",
+    "name": "SMP (Samvardhana Motherson Peguform)",
+    "category": "Tier 1 / Proveedores",
+    "filename": "images/logos/logo_smp.png",
+    "width": 284,
+    "height": 64
+  },
+  {
+    "id": "grupo_antolin",
+    "name": "Grupo Antolin",
+    "category": "Tier 1 / Proveedores",
+    "filename": "images/logos/logo_grupo_antolin.png",
+    "width": 240,
+    "height": 94
+  },
+  {
+    "id": "kolbenschmidt_pistons",
+    "name": "Kolbenschmidt Pistons",
+    "category": "Tier 1 / Proveedores",
+    "filename": "images/logos/logo_kolbenschmidt_pistons.png",
+    "width": 224,
+    "height": 108
+  },
+  {
+    "id": "amazon",
+    "name": "Amazon",
+    "category": "Industrial y Alimentos",
+    "filename": "images/logos/logo_amazon.png",
+    "width": 389,
+    "height": 89
+  },
+  {
+    "id": "king_automation",
+    "name": "King Automation",
+    "category": "Tier 1 / Proveedores",
+    "filename": "images/logos/logo_king_automation.png",
+    "width": 380,
+    "height": 98
+  },
+  {
+    "id": "dominion",
+    "name": "Dominion Global",
+    "category": "Tier 1 / Proveedores",
+    "filename": "images/logos/logo_dominion.png",
+    "width": 254,
+    "height": 117
+  }
+]

@@ -92,33 +92,52 @@ export const CORE_SERVICES: ServiceItem[] = [
 
 export const CLIENT_REFERENCES = [
   // OEMs Automotrices
-  { name: 'Volkswagen', category: 'Automotriz OEM', note: 'Caso documentado Línea 7' },
-  { name: 'Ford', category: 'Automotriz OEM', note: 'Plataformas automotrices' },
-  { name: 'Nissan', category: 'Automotriz OEM', note: 'Manufactura y ensamble' },
-  { name: 'Navistar', category: 'Automotriz OEM', note: 'Vehículos pesados' },
-  { name: 'Stellantis', category: 'Automotriz OEM', note: 'Líneas de ensamble' },
-  { name: 'Freightliner', category: 'Automotriz OEM', note: 'Transporte y logística' },
-  // Tier 1 & Tier 2
-  { name: 'Magna', category: 'Tier 1 / Proveedores', note: 'Componentes estructurales' },
-  { name: 'Gestamp', category: 'Tier 1 / Proveedores', note: 'Estampado y carrocería' },
-  { name: 'Benteler', category: 'Tier 1 / Proveedores', note: 'Sistemas de chasis' },
-  { name: 'Kirchhoff Automotive', category: 'Tier 1 / Proveedores', note: 'Estructuras vehiculares' },
-  { name: 'CIE Pemsa Celaya', category: 'Tier 1 / Proveedores', note: 'Maquinado automotriz' },
-  { name: 'Martinrea', category: 'Tier 1 / Proveedores', note: 'Fluidos y metal estampado' },
-  { name: 'Grupo Antolin', category: 'Tier 1 / Proveedores', note: 'Interiores vehiculares' },
-  { name: 'Kolbenschmidt Pistons', category: 'Tier 1 / Proveedores', note: 'Monitoreo Línea C BRP' },
-  { name: 'SMP', category: 'Tier 1 / Proveedores', note: 'Módulos plásticos exteriores' },
-  { name: 'Foxconn Baja California', category: 'Tier 1 / Proveedores', note: 'Ensamble de alta tecnología' },
-  { name: 'Actemium', category: 'Tier 1 / Proveedores', note: 'Ingeniería eléctrica y control' },
+  { name: 'Volkswagen', category: 'Automotriz OEM', note: 'Caso documentado Línea 7', logoImage: 'images/logos/logo_volkswagen.png' },
+  { name: 'Ford', category: 'Automotriz OEM', note: 'Plataformas automotrices', logoImage: 'images/logos/logo_ford.png' },
+  { name: 'Nissan', category: 'Automotriz OEM', note: 'Manufactura y ensamble', logoImage: 'images/logos/logo_nissan.png' },
+  { name: 'Navistar', category: 'Automotriz OEM', note: 'Vehículos pesados', logoImage: 'images/logos/logo_navistar.png' },
+  { name: 'Stellantis', category: 'Automotriz OEM', note: 'Líneas de ensamble', logoImage: 'images/logos/logo_stellantis.png' },
+  { name: 'Freightliner', category: 'Automotriz OEM', note: 'Transporte y logística', logoImage: 'images/logos/logo_freightliner.png' },
+  { name: 'Peugeot', category: 'Automotriz OEM', note: 'Ensamble y carrocería', logoImage: 'images/logos/logo_peugeot.png' },
+  { name: 'Ascendum / Volvo', category: 'Automotriz OEM', note: 'Maquinaria y equipo pesado', logoImage: 'images/logos/logo_ascendum_volvo.png' },
+
+  // Tier 1 & Proveedores Industriales
+  { name: 'Magna', category: 'Tier 1 / Proveedores', note: 'Componentes estructurales', logoImage: 'images/logos/logo_magna.png' },
+  { name: 'Gestamp', category: 'Tier 1 / Proveedores', note: 'Estampado y carrocería', logoImage: 'images/logos/logo_gestamp.png' },
+  { name: 'Benteler', category: 'Tier 1 / Proveedores', note: 'Sistemas de chasis', logoImage: 'images/logos/logo_benteler.png' },
+  { name: 'Kirchhoff Automotive', category: 'Tier 1 / Proveedores', note: 'Estructuras vehiculares', logoImage: 'images/logos/logo_kirchhoff.png' },
+  { name: 'CIE Pemsa Celaya', category: 'Tier 1 / Proveedores', note: 'Maquinado automotriz', logoImage: 'images/logos/logo_cie_pemsa.png' },
+  { name: 'Grupo Antolin', category: 'Tier 1 / Proveedores', note: 'Interiores vehiculares', logoImage: 'images/logos/logo_grupo_antolin.png' },
+  { name: 'Kolbenschmidt Pistons', category: 'Tier 1 / Proveedores', note: 'Monitoreo Línea C BRP', logoImage: 'images/logos/logo_kolbenschmidt_pistons.png' },
+  { name: 'SMP', category: 'Tier 1 / Proveedores', note: 'Módulos plásticos exteriores', logoImage: 'images/logos/logo_smp.png' },
+  { name: 'Foxconn Baja California', category: 'Tier 1 / Proveedores', note: 'Ensamble de alta tecnología', logoImage: 'images/logos/logo_foxconn.png' },
+  { name: 'Actemium', category: 'Tier 1 / Proveedores', note: 'Ingeniería eléctrica y control', logoImage: 'images/logos/logo_actemium.png' },
+  { name: 'FFT Produktionssysteme', category: 'Tier 1 / Proveedores', note: 'Sistemas de producción automatizados', logoImage: 'images/logos/logo_fft.png' },
+  { name: 'King Automation', category: 'Tier 1 / Proveedores', note: 'Automatización y control', logoImage: 'images/logos/logo_king_automation.png' },
+  { name: 'Dominion Global', category: 'Tier 1 / Proveedores', note: 'Servicios de ingeniería integral', logoImage: 'images/logos/logo_dominion.png' },
+  { name: 'Forza Steel', category: 'Tier 1 / Proveedores', note: 'Tubería y perfiles de acero', logoImage: 'images/logos/logo_forza_steel.png' },
+  { name: 'Julian Electric', category: 'Tier 1 / Proveedores', note: 'Arneses y conectores automotrices', logoImage: 'images/logos/logo_julian_electric.png' },
+  { name: 'SL Corporation', category: 'Tier 1 / Proveedores', note: 'Sistemas de iluminación y chasis', logoImage: 'images/logos/logo_sl_corporation.png' },
+  { name: 'Moresa', category: 'Tier 1 / Proveedores', note: 'Pistones y componentes de motor', logoImage: 'images/logos/logo_moresa.png' },
+
   // Industrial & Bienes de Consumo
-  { name: 'Schneider Electric', category: 'Industrial y Alimentos', note: 'Gestión y control de energía' },
-  { name: 'Thermo Fisher Scientific', category: 'Industrial y Alimentos', note: 'Equipamiento de laboratorio' },
-  { name: 'Grupo Bimbo', category: 'Industrial y Alimentos', note: 'Líneas continuas de producción' },
-  { name: 'Grupo Modelo México', category: 'Industrial y Alimentos', note: 'Envasado y embotellado' },
-  { name: 'Panasonic', category: 'Industrial y Alimentos', note: 'Manufactura electrónica' },
-  { name: 'Crown Brand-Building Packaging', category: 'Industrial y Alimentos', note: 'Empaque metálico' },
-  { name: 'Mattel', category: 'Industrial y Alimentos', note: 'Inyección y manufactura plástica' },
-  { name: 'Amazon', category: 'Industrial y Alimentos', note: 'Centros de distribución' }
+  { name: 'Schneider Electric', category: 'Industrial y Alimentos', note: 'Gestión y control de energía', logoImage: 'images/logos/logo_schneider_electric.png' },
+  { name: 'Thermo Fisher Scientific', category: 'Industrial y Alimentos', note: 'Equipamiento de laboratorio', logoImage: 'images/logos/logo_thermo_fisher.png' },
+  { name: 'Grupo Bimbo', category: 'Industrial y Alimentos', note: 'Líneas continuas de producción', logoImage: 'images/logos/logo_bimbo.png' },
+  { name: 'Grupo Modelo México', category: 'Industrial y Alimentos', note: 'Envasado y embotellado', logoImage: 'images/logos/logo_grupo_modelo.png' },
+  { name: 'Panasonic', category: 'Industrial y Alimentos', note: 'Manufactura electrónica', logoImage: 'images/logos/logo_panasonic.png' },
+  { name: 'Crown Brand-Building Packaging', category: 'Industrial y Alimentos', note: 'Empaque metálico', logoImage: 'images/logos/logo_crown_packaging.png' },
+  { name: 'Owens-Illinois (O-I)', category: 'Industrial y Alimentos', note: 'Envases de vidrio y horneado', logoImage: 'images/logos/logo_owens_illinois.png' },
+  { name: 'Mattel', category: 'Industrial y Alimentos', note: 'Inyección y manufactura plástica', logoImage: 'images/logos/logo_mattel.png' },
+  { name: 'Amazon', category: 'Industrial y Alimentos', note: 'Centros de distribución y logística', logoImage: 'images/logos/logo_amazon.png' },
+  { name: 'Agrichem', category: 'Industrial y Alimentos', note: 'Procesamiento químico industrial', logoImage: 'images/logos/logo_agrichem.png' },
+  { name: 'Fago', category: 'Industrial y Alimentos', note: 'Manufactura y distribución', logoImage: 'images/logos/logo_fago.png' },
+  { name: 'Eurochem', category: 'Industrial y Alimentos', note: 'Química especializada', logoImage: 'images/logos/logo_eurochem.png' },
+
+  // Sector Público e Infraestructura
+  { name: 'SACMEX', category: 'Sector Público e Infraestructura', note: 'Sistema de aguas e infraestructura hidráulica', logoImage: 'images/logos/logo_sacmex.png' },
+  { name: 'Gobierno CDMX', category: 'Sector Público e Infraestructura', note: 'Infraestructura urbana y proyectos gubernamentales', logoImage: 'images/logos/logo_cdmx.png' },
+  { name: 'IMSS', category: 'Sector Público e Infraestructura', note: 'Infraestructura hospitalaria e instalaciones', logoImage: 'images/logos/logo_imss.png' }
 ];
 
 export const TECHNICAL_CREDENTIALS = [

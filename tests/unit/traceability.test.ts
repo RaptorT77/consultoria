@@ -45,6 +45,14 @@ describe('Matriz de Trazabilidad y Datos Factuales', () => {
     const dashboardPath = path.join(publicDir, CASE_STUDY_VW.dashboardImage);
     expect(fs.existsSync(diagramPath), 'El diagrama de flujo debe existir').toBe(true);
     expect(fs.existsSync(dashboardPath), 'El dashboard SCADA debe existir').toBe(true);
+
+    // 4. Client Reference Logos
+    CLIENT_REFERENCES.forEach((c) => {
+      if (c.logoImage) {
+        const logoPath = path.join(publicDir, c.logoImage);
+        expect(fs.existsSync(logoPath), `El logotipo ${c.logoImage} de ${c.name} debe existir en el disco`).toBe(true);
+      }
+    });
   });
 
   it('debe registrar el caso de éxito de Línea 7 VW con datos exactos del PDF', () => {
