@@ -72,7 +72,7 @@ export const Header: React.FC = () => {
           </a>
 
           {/* Desktop Navigation */}
-          <nav className="hidden xl:flex items-center gap-7" aria-label="Navegación Principal">
+          <nav className="hidden lg:flex items-center gap-4 xl:gap-6 2xl:gap-8" aria-label="Navegación Principal">
             {navLinks.map((link) => (
               <a
                 key={link.name}
@@ -81,7 +81,7 @@ export const Header: React.FC = () => {
                   e.preventDefault();
                   handleNavClick(link.href);
                 }}
-                className="text-xs font-semibold uppercase tracking-wider text-gray-200 hover:text-brand-orange transition-colors duration-150 focus:outline-none focus:ring-2 focus:ring-brand-orange rounded-sm px-1.5 py-0.5"
+                className="text-[11px] xl:text-xs font-semibold uppercase tracking-wider text-gray-200 hover:text-brand-orange transition-colors duration-150 focus:outline-none focus:ring-2 focus:ring-brand-orange rounded-sm px-1 py-0.5 whitespace-nowrap"
               >
                 {link.name}
               </a>
@@ -89,8 +89,8 @@ export const Header: React.FC = () => {
           </nav>
 
           {/* Header Action CTA */}
-          <div className="hidden lg:flex items-center gap-5">
-            <div className="text-right text-xs text-gray-300 hidden 2xl:block">
+          <div className="hidden sm:flex items-center gap-4 xl:gap-5">
+            <div className="text-right text-xs text-gray-300 hidden xl:block">
               <div className="flex items-center gap-1.5 text-white font-semibold">
                 <PhoneCall className="w-3.5 h-3.5 text-brand-orange" />
                 <span>81-1692-9019</span>
@@ -100,17 +100,17 @@ export const Header: React.FC = () => {
 
             <Button
               variant="accent"
-              size="md"
+              size="sm"
               onClick={() => handleNavClick('#contacto')}
-              className="rounded-sm"
+              className="rounded-sm text-xs xl:text-sm py-2 px-3 xl:px-4"
             >
-              Agendar Consulta Técnica
+              <span>Agendar Consulta</span>
               <ChevronRight className="w-4 h-4 ml-0.5" />
             </Button>
           </div>
 
-          {/* Mobile Hamburger Toggle */}
-          <div className="xl:hidden flex items-center gap-2">
+          {/* Mobile & Tablet Hamburger Toggle */}
+          <div className="lg:hidden flex items-center gap-2">
             <button
               onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
               className="p-2 text-white hover:text-brand-orange focus:outline-none focus:ring-2 focus:ring-brand-orange rounded-sm"
@@ -122,9 +122,9 @@ export const Header: React.FC = () => {
           </div>
         </div>
 
-        {/* Mobile Navigation Drawer */}
+        {/* Mobile & Tablet Navigation Drawer */}
         {mobileMenuOpen && (
-          <div className="xl:hidden mt-4 pt-4 border-t border-white/10 pb-4 space-y-2 animate-fade-in">
+          <div className="lg:hidden mt-4 pt-4 border-t border-white/10 pb-4 space-y-2 animate-fade-in">
             {navLinks.map((link) => (
               <a
                 key={link.name}

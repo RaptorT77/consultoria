@@ -1,5 +1,6 @@
 import React from 'react';
 import { cn } from '../../utils/cn';
+import { getAssetUrl } from '../../utils/assetUrl';
 
 export interface TraceableImageProps extends React.ImgHTMLAttributes<HTMLImageElement> {
   traceId?: string;
@@ -16,10 +17,12 @@ export const TraceableImage: React.FC<TraceableImageProps> = ({
   className,
   ...props
 }) => {
+  const resolvedSrc = getAssetUrl(src);
+
   return (
     <div className="relative group overflow-hidden rounded-md inline-block w-full">
       <img
-        src={src}
+        src={resolvedSrc}
         alt={alt}
         className={cn('w-full h-auto object-cover transition-transform duration-500', className)}
         loading="lazy"

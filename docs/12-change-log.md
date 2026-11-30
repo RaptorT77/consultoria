@@ -1,5 +1,14 @@
 # 12. Registro de Cambios (Changelog) - Director Consulting Group
 
+## Versión 2.1.0 (2026-11-30) - Corrección de Rutas de Activos y Optimización de Distribución en Pantalla
+- **Autor:** Equipo de Arquitectura e Ingeniería Web.
+- **Entregables:**
+  - Implementación de la utilidad `getAssetUrl` (`src/utils/assetUrl.ts`) para resolver dinámicamente cualquier ruta de imagen contra el subpath de GitHub Pages (`/consultoria/`).
+  - Resolución del error 404 en la imagen de la celda robótica del Hero (`IMG-001`).
+  - Ampliación del ancho del contenedor principal a `max-w-7xl 2xl:max-w-[1380px]` para eliminar vacíos laterales excesivos en monitores de alta resolución (1080p, 1440p).
+  - Optimización responsiva del Header: despliegue de navegación completa desde `lg` (1024px) y menú colapsable táctil optimizado para tablets y móviles (`lg:hidden`).
+  - Iluminación ambiental y proporción balanceada en el bloque Hero.
+
 ## Versión 2.0.0 (2026-11-30) - Alineación Visual con Referencia Xosol Leadership
 - **Autor:** Equipo de Arquitectura e Ingeniería Web.
 - **Referencia Visual:** `https://xosol.com/leadership/`

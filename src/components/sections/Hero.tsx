@@ -90,25 +90,28 @@ export const Hero: React.FC = () => {
           </div>
 
           {/* Right Column: PDF Image Asset */}
-          <div className="lg:col-span-5 relative">
-            <div className="relative mx-auto max-w-lg lg:max-w-none">
-              <div className="relative rounded-sm overflow-hidden shadow-2xl border border-white/15 bg-slate-900">
+          <div className="lg:col-span-5 relative mt-8 lg:mt-0">
+            {/* Ambient Lighting Glow */}
+            <div className="absolute -inset-2 bg-gradient-to-br from-brand-orange/25 via-brand-steel/20 to-transparent rounded-lg blur-2xl opacity-60 pointer-events-none" />
+
+            <div className="relative mx-auto max-w-xl lg:max-w-none">
+              <div className="relative rounded-sm overflow-hidden shadow-2xl border border-white/20 bg-slate-900 group">
                 <TraceableImage
                   src="/images/optimized/hero_robot_cell.png"
                   alt="Celda robótica automatizada de maquinado y prensado industrial"
                   traceId="IMG-001"
                   sourcePage="PDF Pág. 1"
                   showTraceBadge={true}
-                  className="w-full h-auto object-cover max-h-[480px]"
+                  className="w-full h-auto object-cover aspect-[4/3] sm:aspect-[16/10] lg:aspect-[4/3] xl:aspect-[16/10] group-hover:scale-105 transition-transform duration-700"
                 />
 
-                <div className="absolute bottom-3 left-3 right-3 bg-brand-navy/95 backdrop-blur-md p-3.5 rounded-sm border border-white/15 text-xs text-white">
+                <div className="absolute bottom-3 left-3 right-3 bg-brand-navy/95 backdrop-blur-md p-3.5 rounded-sm border border-white/15 text-xs text-white shadow-lg">
                   <div className="flex items-center justify-between font-semibold mb-1">
-                    <span className="flex items-center gap-1.5 text-brand-orange">
-                      <Award className="w-4 h-4" />
+                    <span className="flex items-center gap-1.5 text-brand-orange font-bold">
+                      <Award className="w-4 h-4 shrink-0" />
                       Industrialización & Robótica
                     </span>
-                    <span className="text-[10px] font-mono text-gray-300">Pág. 1 PDF</span>
+                    <span className="text-[10px] font-mono text-gray-300 bg-white/10 px-1.5 py-0.5 rounded">Pág. 1 PDF</span>
                   </div>
                   <p className="text-gray-300 text-[11px] leading-snug">
                     Integración y optimización de celdas de manufactura con control de tiempo de ciclo y cero colisiones.

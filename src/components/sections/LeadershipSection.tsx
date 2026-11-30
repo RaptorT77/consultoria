@@ -5,6 +5,7 @@ import { TraceableImage } from '../media/TraceableImage';
 import { LEADERSHIP_TEAM, ACADEMIC_ALLIANCES } from '../../content/siteData';
 import { TeamMember } from '../../types';
 import { GraduationCap, Phone, Mail, Check, ArrowRight } from 'lucide-react';
+import { getAssetUrl } from '../../utils/assetUrl';
 
 export const LeadershipSection: React.FC = () => {
   const [selectedMember, setSelectedMember] = useState<TeamMember | null>(null);
@@ -183,7 +184,7 @@ export const LeadershipSection: React.FC = () => {
               <div className="md:col-span-5 space-y-4">
                 <div className="w-full aspect-[4/5] rounded-sm overflow-hidden bg-slate-900 border border-slate-200 shadow-sm">
                   <img
-                    src={selectedMember.image}
+                    src={getAssetUrl(selectedMember.image)}
                     alt={selectedMember.imageAlt}
                     className="w-full h-full object-cover object-top"
                   />

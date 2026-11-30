@@ -5,6 +5,21 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [2.1.0] - 2026-11-30
+
+### Fixed
+- **Subpath Asset Resolution on GitHub Pages:**
+  - Implemented `getAssetUrl` utility in `src/utils/assetUrl.ts` resolving relative and absolute `/images/` paths to the active `BASE_URL` (`/consultoria/`).
+  - Corrected Hero robot cell image (`IMG-001`) 404 error on GitHub Pages, ensuring instantaneous 200 OK loading.
+  - Linked `TraceableImage` and all modal headshots through `getAssetUrl` for robust asset resolution across local and production environments.
+
+### Changed
+- **Screen Distribution & Responsive Layout:**
+  - Expanded Container bounds from restrictive 1170px to expansive widescreen layout `max-w-7xl 2xl:max-w-[1380px]`, eliminating oversized empty sidebars on desktop monitors.
+  - Aligned Top Utility Bar with main page container width.
+  - Upgraded Header navigation responsiveness: full menu rendered on laptops and desktops (`lg:flex`), with accessible hamburger drawer on tablets and mobile devices (`lg:hidden`).
+  - Enhanced Hero section grid distribution: balanced columns, ambient lighting glow, and high-impact industrial visual presentation.
+
 ## [2.0.0] - 2026-11-30
 
 ### Changed
