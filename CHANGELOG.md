@@ -5,6 +5,20 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [3.0.0] - 2026-11-30
+
+### Changed
+- **Visual Design, Palette & Typography Overhaul (HCAA Reference Alignment):**
+  - Integrated exact HCAA Industrial Orange Palette from `https://www.hcaa.com.mx/`: Primary Orange (`#FE3800`), Hover Orange (`#D93000`), Pure Black (`#000000`), Dark Text (`#111111`), Muted Text (`#666666`), Light Border (`#E5E5E5`), and Dark Border (`#333333`).
+  - Switched global typography to Google Fonts `DM Sans` (`font-main: 'DM Sans', sans-serif`) in weights 400 (Regular), 500 (Medium), and 700 (Bold).
+  - Adopted HCAA heading style: `font-weight: 700`, `line-height: 1.15`, with `clamp(2.5rem, 5vw, 5rem)` on Hero title.
+  - Redesigned Header to high-contrast clean white surface (`rgba(255, 255, 255, 0.95)` with `backdrop-filter: blur(10px)` and `border-bottom: 1px solid #E5E5E5`) with uppercase 700 navigation links and letter-spacing `0.05em`.
+  - Updated buttons to HCAA specifications: `.btn-primary` (solid/ghost `#FE3800` with scale hover) and `.btn-white` ghost on dark backgrounds.
+  - Transformed cards to clean white surfaces with `#E5E5E5` borders and active hover elevation (`transform: translateY(-5px); border-color: #FE3800`).
+  - Upgraded modals to HCAA dark mode layout with `#000000` background and `#333333` technical borders.
+  - Restyled Footer with pure black background (`#000000`) and top accent line `2px solid #FE3800`.
+  - 100% of textual content, biographies, data, images from PDF, and traceability matrices preserved without modification.
+
 ## [2.1.0] - 2026-11-30
 
 ### Fixed

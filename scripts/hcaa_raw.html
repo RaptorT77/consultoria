@@ -1,0 +1,955 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="canonical" href="https://hcaa-industrial.com/">
+    <link rel="alternate" hreflang="es" href="https://hcaa-industrial.com/">
+    <link rel="alternate" hreflang="en" href="https://hcaa-industrial.com/en.html">
+    <link rel="alternate" hreflang="x-default" href="https://hcaa-industrial.com/">
+    <title>HCAA | Automatización Industrial: Robótica, PLC y SCADA</title>
+    <meta name="description"
+        content="Expertos en automatización industrial, programación de PLC, robótica y sistemas SCADA. Optimice su producción hoy. ¡Solicite una cotización en HCAA!">
+    <link rel="preload" as="image" href="hero.png" fetchpriority="high">
+    <!-- Schema Markup -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Organization",
+          "@id": "https://hcaa-industrial.com/#organization",
+          "name": "HC Advanced Automation",
+          "alternateName": "HCAA",
+          "url": "https://hcaa-industrial.com",
+          "logo": {
+            "@type": "ImageObject",
+            "url": "https://hcaa-industrial.com/logo.png",
+            "width": "100",
+            "height": "32"
+          },
+          "description": "Integrador de sistemas especializado en automatización industrial, robótica y transformación digital.",
+          "contactPoint": {
+            "@type": "ContactPoint",
+            "telephone": "+52-222-123-4567",
+            "contactType": "sales",
+            "areaServed": ["MX", "US", "Latin America"],
+            "availableLanguage": ["es", "en"]
+          },
+          "sameAs": [
+            "https://www.linkedin.com/company/hc-advanced-automation",
+            "https://www.facebook.com/HCAASAdeCV",
+            "https://www.instagram.com/hc_advanced_automation/"
+          ]
+        },
+        {
+          "@type": "Service",
+          "serviceType": "Robótica Industrial",
+          "provider": { "@id": "https://hcaa-industrial.com/#organization" },
+          "description": "Integración de celdas robotizadas para soldadura, paletizado, ensamble y manipulación."
+        },
+        {
+          "@type": "Service",
+          "serviceType": "Programación PLC",
+          "provider": { "@id": "https://hcaa-industrial.com/#organization" },
+          "description": "Desarrollo de lógica de control estandarizada para PLCs y robots bajo normas OEM."
+        },
+        {
+          "@type": "Service",
+          "serviceType": "Virtual Commissioning",
+          "provider": { "@id": "https://hcaa-industrial.com/#organization" },
+          "description": "Validación digital de lógica de control mediante simulación antes de la construcción física."
+        }
+      ]
+    }
+    </script>
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="/favicon.png?v=2" type="image/png">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="container header-container">
+            <a href="#" class="logo" aria-label="HCAA Home">
+                <img src="logo.png" alt="HCAA Logo - Automatización Industrial" width="100" height="32"
+                    style="height: 32px; width: auto;" fetchpriority="high">
+                <span>HCAA</span>
+            </a>
+
+            <!-- Desktop Navigation -->
+            <nav class="nav-menu">
+                <a href="#" class="nav-link">INICIO</a>
+                <a href="#about" class="nav-link">NOSOTROS</a>
+                <a href="#servicios" class="nav-link">SERVICIOS</a>
+                <a href="crp.html" class="nav-link">DISTRIBUIDOR CRP</a>
+                <a href="#careers" class="nav-link">TRABAJAR EN HCAA</a>
+
+                <a href="#news" class="nav-link">NOTICIAS</a>
+                <a href="#contacto" class="nav-link">CONTACTO</a>
+            </nav>
+
+            <div class="header-actions">
+                <!-- Language Selector -->
+                <div class="lang-switch">
+                    <a href="en.html">EN</a>
+                    <span class="divider">|</span>
+                    <a href="#" class="active">ES</a>
+                </div>
+
+                <!-- Mobile Toggle -->
+                <div class="nav-toggle" id="navToggle" role="button" aria-label="Toggle Navigation Menu">
+                    <i data-lucide="menu"></i>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="container fade-up">
+                <span class="text-primary"
+                    style="text-transform: uppercase; letter-spacing: 0.1em; font-weight: 700;">Ingeniería de
+                    Precisión</span>
+                <h1 class="hero-title">
+                    AUTOMATIZACIÓN <br>QUE IMPULSA <br><span class="text-primary">EL FUTURO.</span>
+                </h1>
+                <p class="hero-subtitle text-white">
+                    Optimizamos sus procesos industriales con tecnología de punta. Reducción de costos, aumento de
+                    eficiencia y control total.
+                </p>
+                <div style="display: flex; gap: 16px;">
+                    <a href="#contacto" class="btn btn-primary">COTIZAR PROYECTO</a>
+                    <a href="#servicios" class="btn btn-white">VER SERVICIOS</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Stats Bar ("In Figures") -->
+        <section class="stats-bar fade-up">
+            <div class="container">
+                <div class="stats-grid">
+                    <div>
+                        <span class="stat-number">250+</span>
+                        <span class="stat-label">Proyectos Completados</span>
+                    </div>
+                    <div>
+                        <span class="stat-number">15+</span>
+                        <span class="stat-label">Nuevos Clientes Anuales</span>
+                    </div>
+                    <div>
+                        <span class="stat-number">6</span>
+                        <span class="stat-label">Sectores Industriales</span>
+                    </div>
+                    <div>
+                        <span class="stat-number">20+</span>
+                        <span class="stat-label">Ingenieros Especializados</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Us Section -->
+        <section id="about" class="section-spacing">
+            <div class="container">
+                <!-- Intro -->
+                <div class="text-center fade-up" style="max-width: 800px; margin: 0 auto 64px auto;">
+                    <span class="text-primary" style="font-weight: 700; text-transform: uppercase;">Acerca de
+                        Nosotros</span>
+                    <h2 class="heading-lg" style="margin-top: 8px;">AUTOMATIZACIÓN INDUSTRIAL DESDE 2004</h2>
+                    <p class="text-muted" style="font-size: 1.1rem;">
+                        HC Advanced Automation es un integrador de sistemas especializado en automatización industrial.
+                        Con más de 20 años de experiencia, desarrollamos proyectos en sectores automotriz, alimentación,
+                        farmacéutica, plásticos, energía y logística.
+                    </p>
+                </div>
+
+                <!-- Capacidad Técnica & Highlights -->
+                <div
+                    style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 48px; margin-bottom: 64px;">
+                    <div class="fade-up">
+                        <h3 class="text-primary">Nuestra Capacidad Técnica</h3>
+                        <ul class="tech-list"
+                            style="list-style: none; display: grid; grid-template-columns: 1fr 1fr; gap: 12px;">
+                            <li><i data-lucide="check" style="width: 16px; display: inline;"></i> Automatización de
+                                Líneas</li>
+                            <li><i data-lucide="check" style="width: 16px; display: inline;"></i> Programación de PLC
+                            </li>
+                            <li><i data-lucide="check" style="width: 16px; display: inline;"></i> Integración Robótica
+                            </li>
+                            <li><i data-lucide="check" style="width: 16px; display: inline;"></i> Virtual Commissioning
+                                y OLP</li>
+                            <li><i data-lucide="check" style="width: 16px; display: inline;"></i> Diseño Eléctrico y
+                                Montaje</li>
+                            <li><i data-lucide="check" style="width: 16px; display: inline;"></i> Diseño Mecánico</li>
+                            <li><i data-lucide="check" style="width: 16px; display: inline;"></i> Robótica Colaborativa
+                            </li>
+                            <li><i data-lucide="check" style="width: 16px; display: inline;"></i> Digitalización de
+                                Plantas</li>
+                            <li><i data-lucide="check" style="width: 16px; display: inline;"></i> Consultoría Eficiencia
+                            </li>
+                            <li><i data-lucide="check" style="width: 16px; display: inline;"></i> IA Industrial</li>
+                        </ul>
+                    </div>
+
+                    <div class="fade-up" style="display: flex; flex-direction: column; gap: 24px;">
+                        <div>
+                            <h4>Estándares OEM</h4>
+                            <p class="text-muted">Programación de PLCs y robots bajo estándares de fabricantes como
+                                Siemens, ABB, FANUC y Universal Robots.</p>
+                        </div>
+                        <div>
+                            <h4>Virtual Commissioning</h4>
+                            <p class="text-muted">Simulación y OLP que reducen tiempos de puesta en marcha hasta 40%.
+                            </p>
+                        </div>
+                        <div>
+                            <h4>Cumplimiento de Plazos</h4>
+                            <p class="text-muted">95% de proyectos entregados en tiempo programado.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Vision & Values -->
+                <div class="bg-dark text-white fade-up" style="padding: 48px; border-radius: 8px;">
+                    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 48px;">
+                        <div>
+                            <span class="text-primary" style="font-weight: 700;">VISIÓN 2030</span>
+                            <h3 style="margin-top: 16px;">Líderes en LATAM</h3>
+                            <p style="opacity: 0.8;">
+                                Consolidarnos como referente en automatización industrial en México y Latinoamérica,
+                                integrando IA industrial, robótica colaborativa y sistemas ciberfísicos.
+                            </p>
+                        </div>
+                        <div>
+                            <span class="text-primary" style="font-weight: 700;">NUESTROS VALORES</span>
+                            <ul
+                                style="list-style: none; margin-top: 16px; display: flex; flex-direction: column; gap: 12px;">
+                                <li><strong>Excelencia:</strong> Superamos especificaciones técnicas.</li>
+                                <li><strong>Innovación:</strong> Aplicamos tecnología que genera valor medible.</li>
+                                <li><strong>Transparencia:</strong> Comunicación clara en cada fase.</li>
+                                <li><strong>Compromiso:</strong> Enfoque total en resultados del cliente.</li>
+                                <li><strong>Sostenibilidad:</strong> Optimización de recursos y eficiencia energética.
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section id="servicios" class="section-spacing bg-light">
+            <div class="container">
+                <div class="text-center fade-up" style="margin-bottom: 48px;">
+                    <span class="text-primary" style="font-weight: 700; text-transform: uppercase;">Nuestras
+                        Soluciones</span>
+                    <h2 class="heading-lg" style="margin-top: 8px;">INGENIERÍA INTEGRAL</h2>
+                </div>
+
+                <div class="services-grid fade-up"
+                    style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 32px;">
+                    <!-- Card 1 -->
+                    <article class="service-card" onclick="openModal('robotics')">
+                        <div class="service-icon"><i data-lucide="bot"></i></div>
+                        <h3>Robótica Industrial</h3>
+                        <p class="text-muted">
+                            Integración de celdas robotizadas para soldadura, paletizado, ensamble y manipulación.
+                            Soluciones con robots industriales y colaborativos.
+                        </p>
+                    </article>
+
+                    <!-- Card 2 -->
+                    <article class="service-card" onclick="openModal('manufacturing')">
+                        <div class="service-icon"><i data-lucide="factory"></i></div>
+                        <h3>Fabricación Especializada</h3>
+                        <p class="text-muted">
+                            Diseño y manufactura de fixtures, gages, herramentales y maquinaria especial adaptada a
+                            requerimientos de producción.
+                        </p>
+                    </article>
+
+                    <!-- Card 3 -->
+                    <article class="service-card" onclick="openModal('plc')">
+                        <div class="service-icon"><i data-lucide="cpu"></i></div>
+                        <h3>Programación PLC y Robótica</h3>
+                        <p class="text-muted">
+                            Desarrollo de lógica de control estandarizada para PLCs y robots bajo normas OEM de las
+                            principales marcas industriales.
+                        </p>
+                    </article>
+
+                    <!-- Card 4 -->
+                    <article class="service-card" onclick="openModal('engineering')">
+                        <div class="service-icon"><i data-lucide="ruler"></i></div>
+                        <h3>Ingeniería de Proyectos</h3>
+                        <p class="text-muted">
+                            Gestión integral de ingeniería eléctrica, mecánica y de control desde diseño hasta
+                            validación, garantizando calidad y cumplimiento.
+                        </p>
+                    </article>
+
+                    <!-- Card 5 -->
+                    <article class="service-card" onclick="openModal('installation')">
+                        <div class="service-icon"><i data-lucide="wrench"></i></div>
+                        <h3>Instalación y Puesta en Marcha</h3>
+                        <p class="text-muted">
+                            Montaje eléctrico, mecánico y comisionamiento en sitio para garantizar arranque exitoso de
+                            sistemas automatizados.
+                        </p>
+                    </article>
+
+                    <!-- Card 6 -->
+                    <article class="service-card" onclick="openModal('virtual')">
+                        <div class="service-icon"><i data-lucide="monitor-play"></i></div>
+                        <h3>Virtual Commissioning</h3>
+                        <p class="text-muted">
+                            Validación digital de lógica de control mediante simulación antes de la construcción física,
+                            reduciendo tiempos y riesgos.
+                        </p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- "Why Us" Section (Big Numbers) -->
+        <section class="section-spacing bg-dark">
+            <div class="container">
+                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 48px;">
+                    <div class="fade-up">
+                        <span class="text-primary" style="font-weight: 700; text-transform: uppercase;">Por qué
+                            elegirnos</span>
+                        <h2 class="text-white heading-xl">RESULTADOS TANGIBLES.</h2>
+                        <p class="text-muted" style="margin-bottom: 32px;">
+                            No somos solo proveedores, somos socios estratégicos en su crecimiento industrial.
+                        </p>
+                        <a href="#contacto" class="btn btn-primary">HABLEMOS</a>
+                    </div>
+
+                    <div class="why-us-list fade-up">
+                        <!-- Item 01 -->
+                        <div class="why-item">
+                            <span class="big-number">01</span>
+                            <div class="why-content">
+                                <h3 class="text-white">Experiencia Certificada</h3>
+                                <p class="text-muted">Ingenieros certificados en las principales plataformas de
+                                    automatización del mercado.</p>
+                            </div>
+                        </div>
+
+                        <!-- Item 02 -->
+                        <div class="why-item">
+                            <span class="big-number">02</span>
+                            <div class="why-content">
+                                <h3 class="text-white">Enfoque en Seguridad</h3>
+                                <p class="text-muted">Priorizamos la seguridad operativa y el cumplimiento de normativas
+                                    en cada implementación.</p>
+                            </div>
+                        </div>
+
+                        <!-- Item 03 -->
+                        <div class="why-item">
+                            <span class="big-number">03</span>
+                            <div class="why-content">
+                                <h3 class="text-white">Soporte Post-Venta</h3>
+                                <p class="text-muted">Acompañamiento continuo para asegurar que su inversión siga
+                                    rindiendo frutos.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Careers Section -->
+        <section id="careers" class="section-spacing bg-white">
+            <div class="container">
+                <div class="text-center fade-up" style="max-width: 800px; margin: 0 auto 64px auto;">
+                    <span class="text-primary" style="font-weight: 700; text-transform: uppercase;">Únete al
+                        Equipo</span>
+                    <h2 class="heading-lg" style="margin-top: 8px;">¿POR QUÉ UNIRTE A HCAA?</h2>
+                    <p class="text-muted" style="font-size: 1.1rem;">
+                        En HCAA queremos que alcances tu máximo potencial profesional a través de:
+                    </p>
+                </div>
+
+                <div class="fade-up"
+                    style="display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 48px; margin-bottom: 64px;">
+                    <!-- Item 1 -->
+                    <div style="display: flex; gap: 16px;">
+                        <div style="min-width: 24px;"><i data-lucide="check" class="text-primary"></i></div>
+                        <div>
+                            <h4 style="margin-bottom: 8px;">Equipo colaborativo</h4>
+                            <p class="text-muted">Entorno dinámico que fomenta la comunicación, el trabajo en equipo y
+                                el crecimiento conjunto.</p>
+                        </div>
+                    </div>
+
+                    <!-- Item 2 -->
+                    <div style="display: flex; gap: 16px;">
+                        <div style="min-width: 24px;"><i data-lucide="check" class="text-primary"></i></div>
+                        <div>
+                            <h4 style="margin-bottom: 8px;">Ambiente laboral positivo</h4>
+                            <p class="text-muted">Espacios de trabajo cómodos, seguros y diseñados para la productividad
+                                y el bienestar.</p>
+                        </div>
+                    </div>
+
+                    <!-- Item 3 -->
+                    <div style="display: flex; gap: 16px;">
+                        <div style="min-width: 24px;"><i data-lucide="check" class="text-primary"></i></div>
+                        <div>
+                            <h4 style="margin-bottom: 8px;">Programa de onboarding</h4>
+                            <p class="text-muted">Incorporación estructurada con capacitación técnica desde el primer
+                                día para asegurar tu éxito.</p>
+                        </div>
+                    </div>
+
+                    <!-- Item 4 -->
+                    <div style="display: flex; gap: 16px;">
+                        <div style="min-width: 24px;"><i data-lucide="check" class="text-primary"></i></div>
+                        <div>
+                            <h4 style="margin-bottom: 8px;">Desarrollo profesional continuo</h4>
+                            <p class="text-muted">Acceso a formación especializada en automatización industrial, PLC,
+                                robótica y tecnologías emergentes.</p>
+                        </div>
+                    </div>
+
+                    <!-- Item 5 -->
+                    <div style="display: flex; gap: 16px;">
+                        <div style="min-width: 24px;"><i data-lucide="check" class="text-primary"></i></div>
+                        <div>
+                            <h4 style="margin-bottom: 8px;">Proyectos desafiantes</h4>
+                            <p class="text-muted">Participación en proyectos de automatización para clientes líderes en
+                                sectores automotriz, alimentario, farmacéutico y energético.</p>
+                        </div>
+                    </div>
+
+                    <!-- Item 6 -->
+                    <div style="display: flex; gap: 16px;">
+                        <div style="min-width: 24px;"><i data-lucide="check" class="text-primary"></i></div>
+                        <div>
+                            <h4 style="margin-bottom: 8px;">Cultura de innovación</h4>
+                            <p class="text-muted">Trabajamos con tecnologías de vanguardia: Virtual Commissioning, IA
+                                industrial, robótica colaborativa y sistemas ciberfísicos.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="text-center fade-up"
+                    style="background: #f8f9fa; padding: 48px; border-radius: 8px; border: 1px solid var(--border-light);">
+                    <p class="text-primary"
+                        style="font-size: 1.5rem; font-weight: 700; margin-bottom: 32px; line-height: 1.4;">
+                        Nos apasiona desarrollar talento técnico de clase mundial.<br>¿Te unes a nosotros?
+                    </p>
+                    <a href="mailto:contacto@hcaa.com.mx?subject=Solicitud de Empleo - CV" class="btn btn-filled"
+                        style="padding: 16px 48px; font-size: 1.1rem;">ENVÍANOS TU CV</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- News Section -->
+        <section id="news" class="section-spacing bg-dark">
+            <div class="container">
+                <div class="text-center fade-up" style="margin-bottom: 48px;">
+                    <span class="text-primary" style="font-weight: 700; text-transform: uppercase;">Actualidad</span>
+                    <h2 class="text-white heading-lg" style="margin-top: 8px;">NOTICIAS RECIENTES</h2>
+                </div>
+
+                <div class="fade-up"
+                    style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 32px;">
+                    <!-- News 1 -->
+                    <article class="news-card">
+                        <div>
+                            <span class="news-date">OCTUBRE 2025</span>
+                            <h3>Expansión de Operaciones al Bajío</h3>
+                            <p>HCAA inaugura nueva oficina técnica en Querétaro para atender la creciente demanda del
+                                sector automotriz en la región.</p>
+                        </div>
+                        <a href="#" class="read-more">Leer Noticia <i data-lucide="arrow-right"
+                                style="width: 16px;"></i></a>
+                    </article>
+
+                    <!-- News 2 -->
+                    <article class="news-card">
+                        <div>
+                            <span class="news-date">SEPTIEMBRE 2025</span>
+                            <h3>Alianza Estratégica con Siemens</h3>
+                            <p>Nos convertimos en Solution Partner certificado para la implementación de Gemelos
+                                Digitales en líneas de ensamble.</p>
+                        </div>
+                        <a href="#" class="read-more">Leer Noticia <i data-lucide="arrow-right"
+                                style="width: 16px;"></i></a>
+                    </article>
+
+                    <!-- News 3 -->
+                    <article class="news-card">
+                        <div>
+                            <span class="news-date">AGOSTO 2025</span>
+                            <h3>Nuevo Laboratorio de Robótica</h3>
+                            <p>Abrimos nuestro centro de formación en CDMX equipado con las últimas celdas colaborativas
+                                para capacitación.</p>
+                        </div>
+                        <a href="#" class="read-more">Leer Noticia <i data-lucide="arrow-right"
+                                style="width: 16px;"></i></a>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contacto" class="section-spacing bg-light">
+            <div class="container" style="max-width: 800px;">
+                <div class="text-center" style="margin-bottom: 48px;">
+                    <h2 class="heading-lg">INICIE SU TRANSFORMACIÓN</h2>
+                    <p class="text-muted">Complete el formulario y un ingeniero especializado analizará su caso.</p>
+                </div>
+
+                <form id="contactForm">
+                    <input type="hidden" id="fecha" name="fecha">
+
+                    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 16px;">
+                        <input type="text" name="name" class="form-input" placeholder="Nombre" required>
+                        <input type="text" name="lastName" class="form-input" placeholder="Apellido" required>
+                    </div>
+
+                    <input type="email" name="email" class="form-input" placeholder="Email Corporativo" required>
+                    <input type="tel" name="phone" class="form-input" placeholder="Teléfono" required>
+                    <input type="text" name="company" class="form-input" placeholder="Empresa" required>
+
+                    <textarea name="pain" class="form-input" rows="4"
+                        placeholder="Describa su proyecto o desafío actual..." required></textarea>
+
+                    <button type="submit" class="btn btn-primary"
+                        style="width: 100%; background-color: var(--primary); color: white;">
+                        <span id="btnText">ENVIAR SOLICITUD</span>
+                    </button>
+                    <p id="formStatus" class="text-center" style="margin-top: 16px; font-weight: 500;"></p>
+                </form>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Location/Presence Section -->
+    <section class="section-spacing bg-light">
+        <div class="container">
+            <div class="location-grid">
+                <!-- Text Content -->
+                <div class="fade-up">
+                    <h2 class="text-primary heading-lg" style="margin-bottom: 24px;">Presencia Nacional e
+                        Internacional</h2>
+                    <p class="text-muted" style="margin-bottom: 24px;">
+                        Atendemos proyectos en toda la República Mexicana y Latinoamérica.
+                    </p>
+                    <p class="text-muted" style="margin-bottom: 24px;">
+                        Contamos con una sucursal en Chattanooga, Tennessee, desde donde brindamos soporte y
+                        soluciones especializadas a nuestros clientes locales, Europa y Asia.
+                    </p>
+                    <p class="text-muted" style="margin-bottom: 32px;">
+                        Nuestra infraestructura y experiencia nos permiten atender proyectos globales con la misma
+                        calidad,
+                        compromiso y enfoque técnico que nos distingue.
+                    </p>
+                    <a href="#contacto" class="btn btn-filled">Contáctanos</a>
+                </div>
+
+                <!-- Map -->
+                <div class="fade-up"
+                    style="box-shadow: 0 10px 30px rgba(0,0,0,0.1); border-radius: 12px; overflow: hidden;">
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3772.669315486884!2d-98.2435474!3d18.9902636!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x85cfc5c765507987%3A0xe1bd4240767520e0!2sC.%20San%20Ignacio%2013314%2C%20Amp%20Guadalupe%20Hidalgo%2C%2072490%20Puebla%2C%20Pue.!5e0!3m2!1ses-419!2smx!4v1705590000000!5m2!1ses-419!2smx"
+                        width="100%" height="400" style="border:0;" allowfullscreen="" loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer bg-dark">
+        <div class="footer-top">
+            <div class="container">
+                <div class="footer-grid">
+                    <!-- Column 1: Brand -->
+                    <div class="footer-col footer-brand">
+                        <h3 class="text-white" style="margin-bottom: 16px;">HCAA</h3>
+                        <p>Automatización Industrial Avanzada.</p>
+                        <div style="display: flex; gap: 12px;">
+                            <a href="https://www.linkedin.com/company/27024052/admin/page-posts/published/"
+                                target="_blank" class="text-white" style="opacity: 0.7; transition: opacity 0.2s;"
+                                aria-label="LinkedIn">
+                                <i data-lucide="linkedin" style="width: 24px;"></i>
+                            </a>
+                            <a href="https://web.facebook.com/HCAASAdeCV?rdid=aJtBUUJmTIuAgnxh&share_url=https%3A%2F%2Fweb.facebook.com%2Fshare%2F16rMFFv9DS%2F%3F_rdc%3D1%26_rdr#"
+                                target="_blank" class="text-white" style="opacity: 0.7; transition: opacity 0.2s;"
+                                aria-label="Facebook">
+                                <i data-lucide="facebook" style="width: 24px;"></i>
+                            </a>
+                            <a href="https://www.tiktok.com/@hcadvancesautomation?_r=1&_t=ZT-93AzwfePL4g"
+                                target="_blank" class="text-white" style="opacity: 0.7; transition: opacity 0.2s;"
+                                aria-label="TikTok">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round" class="lucide lucide-tiktok">
+                                    <path d="M9 12a4 4 0 1 0 4 4V4a5 5 0 0 0 5 5" />
+                                </svg>
+                            </a>
+                            <a href="https://www.instagram.com/hc_advanced_automation/" target="_blank"
+                                class="text-white" style="opacity: 0.7; transition: opacity 0.2s;"
+                                aria-label="Instagram">
+                                <i data-lucide="instagram" style="width: 24px;"></i>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Column 2: Menu -->
+                    <div class="footer-col">
+                        <h4>MENÚ</h4>
+                        <ul class="footer-links">
+                            <li><a href="#servicios">Servicios</a></li>
+                            <li><a href="#careers">Trabajar en HCAA</a></li>
+                            <li><a href="#news">Noticias</a></li>
+                            <li><a href="#contacto">Contacto</a></li>
+                        </ul>
+                    </div>
+
+                    <!-- Column 3: Legal -->
+                    <div class="footer-col">
+                        <h4>LEGAL</h4>
+                        <ul class="footer-links">
+                            <li><a href="javascript:void(0)" onclick="openModal('legal-privacy')">Política de
+                                    privacidad</a></li>
+                            <li><a href="javascript:void(0)" onclick="openModal('legal-notice')">Aviso legal</a></li>
+                            <li><a href="javascript:void(0)" onclick="openModal('legal-cookies')">Política de
+                                    cookies</a></li>
+                        </ul>
+                    </div>
+
+                    <!-- Column 4: Certificates (Placeholder from reference) -->
+                    <div class="footer-col">
+                        <h4>CERTIFICADOS Y ESTANDARES</h4>
+                        <!-- Placeholder icons using Lucide just to fill space visually similar to reference -->
+                        <div style="display: flex; gap: 12px; opacity: 0.7; cursor: pointer;"
+                            onclick="openModal('certifications')">
+                            <i data-lucide="award" class="text-primary"></i>
+                            <i data-lucide="shield-check" class="text-primary"></i>
+                            <i data-lucide="badge-check" class="text-primary"></i>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="footer-bottom">
+                    &copy; 2026 HCAA. Todos los derechos reservados.
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Service Modals -->
+    <div id="modal-overlay" class="modal-overlay" onclick="closeModal()">
+        <!-- Content will be injected dynamically or we can have multiple modals -->
+    </div>
+
+    <!-- Hidden Templates for Modals -->
+    <div id="modal-content-robotics" class="hidden-modal-content" style="display:none;">
+        <div class="modal-body">
+            <h3>Robótica Industrial</h3>
+            <p>HCAA implementa soluciones avanzadas de integración robótica que combinan ingeniería especializada con
+                tecnologías de vanguardia, impulsando la transformación digital de procesos productivos.</p>
+            <p>Nuestros servicios incluyen:</p>
+            <ul>
+                <li>Integración de robots industriales y colaborativos en celdas automatizadas</li>
+                <li>Configuración y programación de robots para manufactura, ensamble y control de calidad</li>
+                <li>Implementación de tecnologías de movilidad, unión, soldadura, visión, transporte y adhesión</li>
+                <li>Comunicación entre PLC, HMI y sistemas SCADA en tiempo real</li>
+                <li>Desarrollo de soluciones IoT para monitoreo remoto y análisis predictivo</li>
+                <li>Simulación y pruebas virtuales para reducir tiempos de puesta en marcha</li>
+                <li>Capacitación técnica especializada para equipos de operación y mantenimiento</li>
+            </ul>
+            </ul>
+            <div class="modal-cta">
+                <p>¿Quieres saber más sobre Robótica Industrial?</p>
+                <a href="#contacto" onclick="closeModal()" class="btn btn-filled">CONTÁCTANOS</a>
+            </div>
+        </div>
+    </div>
+
+    <div id="modal-content-manufacturing" class="hidden-modal-content" style="display:none;">
+        <div class="modal-body">
+            <h3>Fabricación Especializada</h3>
+            <p>HCAA fabrica soluciones personalizadas para múltiples sectores, ofreciendo servicios integrales desde el
+                diseño inicial hasta la entrega del producto final. Transformamos requerimientos técnicos en resultados
+                concretos mediante procesos confiables y de alto estándar de calidad.</p>
+            <p>Nuestros servicios incluyen:</p>
+            <ul>
+                <li>Fabricación de componentes mecánicos, estructuras metálicas y piezas técnicas con tecnología CAD/CAM
+                    y maquinaria CNC</li>
+                <li>Producción de sistemas eléctricos y electrónicos, incluyendo cableados, tableros, sensores y
+                    ensamblajes integrados</li>
+                <li>Procesos de manufactura especializados: soldadura, maquinado, corte por láser, inyección de
+                    plásticos y tratamientos superficiales</li>
+                <li>Gestión de cadena de suministro, desde adquisición de materia prima hasta logística de entrega del
+                    producto terminado</li>
+                <li>Integración de equipos industriales fabricados bajo especificaciones de operación, seguridad y
+                    normativa vigente</li>
+                <li>Documentación técnica, trazabilidad y control de calidad como parte integral de cada proceso de
+                    fabricación</li>
+                <li>Fabricación bajo demanda o por proyecto, adaptándonos a sectores como automotriz, alimentario,
+                    energético, farmacéutico y más</li>
+            </ul>
+            </ul>
+            <div class="modal-cta">
+                <p>¿Quieres saber más sobre Fabricación Especializada?</p>
+                <a href="#contacto" onclick="closeModal()" class="btn btn-filled">CONTÁCTANOS</a>
+            </div>
+        </div>
+    </div>
+
+    <div id="modal-content-plc" class="hidden-modal-content" style="display:none;">
+        <div class="modal-body">
+            <h3>Programación PLC y Robótica</h3>
+            <p>HCAA se especializa en el desarrollo, implementación y optimización de soluciones tecnológicas para
+                automatización industrial, con enfoque en la programación de controladores lógicos programables (PLC) y
+                sistemas robóticos avanzados.</p>
+            <p>Nuestro alcance comprende:</p>
+            <ul>
+                <li>Diseño y programación de sistemas PLC bajo estándares nacionales e internacionales, utilizando
+                    lenguajes estructurados para garantizar eficiencia y versatilidad</li>
+                <li>Integración de robots industriales en entornos automatizados, desde configuración inicial hasta
+                    desarrollo de rutinas de operación específicas para manufactura, ensamble y control de calidad</li>
+                <li>Comunicación entre PLC, HMI y sistemas SCADA, asegurando visualización, supervisión y control
+                    eficiente de procesos industriales en tiempo real</li>
+                <li>Desarrollo de soluciones IoT que permiten monitoreo remoto, trazabilidad de datos operativos y
+                    análisis predictivo para mejora continua de procesos</li>
+                <li>Simulación y pruebas virtuales de sistemas automatizados mediante plataformas digitales para reducir
+                    tiempos de puesta en marcha y minimizar riesgos operacionales</li>
+                <li>Capacitación técnica especializada dirigida a equipos de mantenimiento, ingeniería y operación,
+                    fomentando el conocimiento práctico en programación, seguridad y eficiencia en entornos industriales
+                    automatizados</li>
+            </ul>
+            </ul>
+            <div class="modal-cta">
+                <p>¿Quieres saber más sobre Programación PLC y Robótica?</p>
+                <a href="#contacto" onclick="closeModal()" class="btn btn-filled">CONTÁCTANOS</a>
+            </div>
+        </div>
+    </div>
+
+    <div id="modal-content-engineering" class="hidden-modal-content" style="display:none;">
+        <div class="modal-body">
+            <h3>Ingeniería de Proyectos</h3>
+            <p>HCAA desarrolla soluciones integrales en ingeniería, enfocadas en el diseño mecánico y eléctrico para
+                proyectos industriales, comerciales y tecnológicos.</p>
+            <p>Ofrecemos:</p>
+            <ul>
+                <li>Diseño mecánico de estructuras, componentes y sistemas, utilizando herramientas CAD/CAE para
+                    garantizar precisión, funcionalidad y resistencia</li>
+                <li>Diseño eléctrico de sistemas de potencia, control y señalización, conforme a normativas técnicas y
+                    criterios de eficiencia energética</li>
+                <li>Integración multidisciplinaria que permite la armonización entre elementos mecánicos y eléctricos
+                    desde la fase conceptual hasta la ejecución del proyecto</li>
+                <li>Servicios de documentación técnica, simulación y modelado, asegurando la trazabilidad y correcta
+                    implementación de cada solución</li>
+            </ul>
+            </ul>
+            <div class="modal-cta">
+                <p>¿Quieres saber más sobre Ingeniería de Proyectos?</p>
+                <a href="#contacto" onclick="closeModal()" class="btn btn-filled">CONTÁCTANOS</a>
+            </div>
+        </div>
+    </div>
+
+    <div id="modal-content-installation" class="hidden-modal-content" style="display:none;">
+        <div class="modal-body">
+            <h3>Instalación y Puesta en Marcha</h3>
+            <p>HCAA ofrece servicios integrales de montaje industrial, abarcando instalaciones eléctricas, ensamblajes
+                mecánicos y puesta en marcha de equipos, con enfoque en eficiencia, seguridad y cumplimiento de
+                normativas técnicas.</p>
+            <p>Nuestros servicios comprenden:</p>
+            <ul>
+                <li>Montaje mecánico de estructuras, líneas de producción, equipos especiales y sistemas de transporte,
+                    bajo planos técnicos y especificaciones del cliente</li>
+                <li>Montaje eléctrico de baja y media tensión, incluyendo tendido de cableado, instalación de tableros
+                    de control, instrumentación y automatización</li>
+                <li>Instalación y puesta en marcha de maquinaria y equipos industriales, garantizando correcta
+                    alineación, nivelación y operación de los sistemas</li>
+                <li>Supervisión técnica, pruebas de funcionamiento y documentación de obra, asegurando trazabilidad y
+                    calidad en cada fase del proyecto</li>
+                <li>Personal capacitado y cumplimiento riguroso de normas de seguridad industrial, aplicando estándares
+                    internacionales y buenas prácticas</li>
+            </ul>
+            <p>Nuestro compromiso es brindar soluciones confiables que impulsen la productividad de nuestros clientes,
+                integrando componentes mecánicos y eléctricos en entornos industriales diversos.</p>
+            <p>Nuestro compromiso es brindar soluciones confiables que impulsen la productividad de nuestros clientes,
+                integrando componentes mecánicos y eléctricos en entornos industriales diversos.</p>
+            <div class="modal-cta">
+                <p>¿Quieres saber más sobre Instalación y Puesta en Marcha?</p>
+                <a href="#contacto" onclick="closeModal()" class="btn btn-filled">CONTÁCTANOS</a>
+            </div>
+        </div>
+    </div>
+
+    <div id="modal-content-virtual" class="hidden-modal-content" style="display:none;">
+        <div class="modal-body">
+            <h3>Virtual Commissioning</h3>
+            <p>HCAA ofrece soluciones avanzadas de Virtual Commissioning, permitiendo validar sistemas de automatización
+                y controlar el comportamiento de procesos industriales en entornos digitales antes de su implementación
+                física. Este enfoque garantiza eficiencia, precisión y reducción de tiempos y costos en la puesta en
+                marcha de proyectos.</p>
+            <p>Los principales servicios incluyen:</p>
+            <ul>
+                <li>Simulación de sistemas automatizados, replicando la interacción de PLCs, HMIs, sensores y actuadores
+                    en plataformas virtuales</li>
+                <li>Validación de lógica de control y secuencias operativas antes de la instalación real, permitiendo
+                    ajustes preventivos en el diseño</li>
+                <li>Reducción de tiempos de parada y retrabajo mediante pruebas exhaustivas en entornos controlados</li>
+                <li>Pruebas de integración con sistemas eléctricos, mecánicos y robóticos, asegurando coherencia entre
+                    disciplinas técnicas</li>
+                <li>Uso de herramientas como Siemens, Rockwell Emulate y herramientas CAD/CAE para una simulación
+                    realista y conectada</li>
+                <li>Colaboración entre equipos de ingeniería, programación y operación, facilitando la validación
+                    conjunta del sistema</li>
+                <li>Capacitación sobre entornos virtuales y protocolos de simulación, fortaleciendo el conocimiento
+                    técnico del personal involucrado</li>
+            </ul>
+            <p>Mediante nuestro enfoque de Virtual Commissioning, acompañamos a las empresas en su transición hacia
+                proyectos más ágiles, seguros y digitalmente preparados, alineándonos con los principios de la Industria
+                4.0.</p>
+            <p>Mediante nuestro enfoque de Virtual Commissioning, acompañamos a las empresas en su transición hacia
+                proyectos más ágiles, seguros y digitalmente preparados, alineándonos con los principios de la Industria
+                4.0.</p>
+            <div class="modal-cta">
+                <p>¿Quieres saber más sobre Virtual Commissioning?</p>
+                <a href="#contacto" onclick="closeModal()" class="btn btn-filled">CONTÁCTANOS</a>
+            </div>
+        </div>
+    </div>
+
+    <div id="modal-content-legal-privacy" class="hidden-modal-content" style="display:none;">
+        <div class="modal-body">
+            <h3>Aviso de Privacidad</h3>
+            <p style="margin-bottom: 16px;"><strong>HCAA</strong>, con domicilio en México, es responsable del uso y
+                protección de sus datos personales, y al respecto le informamos lo siguiente:</p>
+
+            <h4 style="color: var(--primary); margin: 16px 0 8px;">¿Para qué fines utilizaremos sus datos personales?
+            </h4>
+            <p>Los datos personales que recabamos de usted, los utilizaremos para las siguientes finalidades que son
+                necesarias para el servicio que solicita:</p>
+            <ul>
+                <li>Proveer los servicios de ingeniería y automatización requeridos.</li>
+                <li>Facturación y cobro.</li>
+                <li>Evaluación para reclutamiento y selección de personal (sección "Trabajar en HCAA").</li>
+                <li>Dar respuesta a solicitudes de cotización enviadas a través de nuestro sitio web.</li>
+            </ul>
+
+            <h4 style="color: var(--primary); margin: 16px 0 8px;">¿Qué datos personales utilizaremos?</h4>
+            <p>Para llevar a cabo las finalidades descritas en el presente aviso de privacidad, utilizaremos los
+                siguientes datos personales: Nombre, Teléfono, Correo electrónico, Nombre de la empresa y Cargo.</p>
+
+            <h4 style="color: var(--primary); margin: 16px 0 8px;">Derechos ARCO</h4>
+            <p>Usted tiene derecho a conocer qué datos personales tenemos de usted, para qué los utilizamos y las
+                condiciones del uso que les damos (Acceso). Asimismo, es su derecho solicitar la corrección de su
+                información personal en caso de que esté desactualizada, sea inexacta o incompleta (Rectificación); que
+                la eliminemos de nuestros registros o bases de datos cuando considere que la misma no está siendo
+                utilizada adecuadamente (Cancelación); así como oponerse al uso de sus datos personales para fines
+                específicos (Oposición).</p>
+        </div>
+    </div>
+
+    <div id="modal-content-legal-notice" class="hidden-modal-content" style="display:none;">
+        <div class="modal-body">
+            <h3>Aviso Legal</h3>
+            <p style="margin-bottom: 16px;">El presente Aviso Legal regula el uso del sitio web de
+                <strong>HCAA</strong>.
+            </p>
+
+            <h4 style="color: var(--primary); margin: 16px 0 8px;">Propiedad Intelectual</h4>
+            <p>Todos los contenidos del sitio web (incluyendo, sin carácter limitativo, bases de datos, imágenes y
+                fotografías, dibujos, gráficos y archivos de texto) son propiedad de HCAA o de los proveedores de
+                contenidos, habiendo sido, en este último caso, objeto de licencia o cesión por parte de los mismos, y
+                están protegidos por las normas nacionales e internacionales de propiedad intelectual.</p>
+
+            <h4 style="color: var(--primary); margin: 16px 0 8px;">Responsabilidad</h4>
+            <p>HCAA no garantiza la inexistencia de interrupciones o errores en el acceso al sitio web, aunque
+                desarrollará sus mejores esfuerzos para, en su caso, evitarlos, subsanarlos o actualizarlos. HCAA no se
+                hace responsable de los posibles errores de seguridad que se puedan producir ni de los posibles daños
+                que puedan causarse al sistema informático del usuario.</p>
+        </div>
+    </div>
+
+    <div id="modal-content-legal-cookies" class="hidden-modal-content" style="display:none;">
+        <div class="modal-body">
+            <h3>Política de Cookies</h3>
+            <p style="margin-bottom: 16px;">En HCAA utilizamos cookies propias y de terceros para mejorar nuestros
+                servicios y mostrarle publicidad relacionada con sus preferencias mediante el análisis de sus hábitos de
+                navegación.</p>
+
+            <h4 style="color: var(--primary); margin: 16px 0 8px;">¿Qué son las cookies?</h4>
+            <p>Una cookie es un fichero que se descarga en su ordenador al acceder a determinadas páginas web. Las
+                cookies permiten a una página web, entre otras cosas, almacenar y recuperar información sobre los
+                hábitos de navegación de un usuario o de su equipo.</p>
+
+            <h4 style="color: var(--primary); margin: 16px 0 8px;">Gestión de Cookies</h4>
+            <p>Usted puede permitir, bloquear o eliminar las cookies instaladas en su equipo mediante la configuración
+                de las opciones del navegador instalado en su ordenador.</p>
+        </div>
+    </div>
+
+    <div id="modal-content-certifications" class="hidden-modal-content" style="display:none;">
+        <div class="modal-body">
+            <h3>Certificaciones y Estándares de Clase Mundial</h3>
+            <p style="margin-bottom: 24px;">En HCAA mantenemos el más alto nivel de calidad en cada proyecto de
+                automatización industrial. Contamos con las certificaciones y cumplimos con los estándares más exigentes
+                de la industria automotriz global:</p>
+
+            <h4 style="color: var(--primary); margin: 24px 0 16px;">Estándares Internacionales:</h4>
+            <ul style="margin-bottom: 24px;">
+                <li style="margin-bottom: 8px;"><strong>NAAMS (Global Standard Components)</strong> - Estándar
+                    reconocido por Ford, GM y Stellantis</li>
+                <li style="margin-bottom: 8px;"><strong>HES (Honda Engineering Standard)</strong> - Requisitos técnicos
+                    de Honda Motor Company</li>
+                <li style="margin-bottom: 8px;"><strong>VASS Standard</strong> - Estándar del grupo Volkswagen para
+                    proveedores automotrices</li>
+                <li style="margin-bottom: 8px;"><strong>ISO</strong> - Certificación internacional en sistemas de
+                    gestión de calidad</li>
+                <li style="margin-bottom: 8px;"><strong>UL</strong> - Certificación de seguridad eléctrica</li>
+                <li style="margin-bottom: 8px;"><strong>CE</strong> - Conformidad europea para salud, seguridad y
+                    protección ambiental</li>
+            </ul>
+
+            <h4 style="color: var(--primary); margin: 24px 0 16px;">Fabricantes Automotrices con los que trabajamos bajo
+                estos estándares:</h4>
+
+            <h5 style="color: var(--text-light); margin: 16px 0 8px; font-weight: 600;">Camiones y Vehículos
+                Comerciales:</h5>
+            <p style="opacity: 0.8; margin-bottom: 16px;">IVECO, Mercedes-Benz, Nissan, SCANIA, MAN, Volkswagen Camiones
+                Ómnibus, International, FUSO, Astra, MAESK, Renault Trucks, Freightliner, Volvo, Daimler Truck</p>
+
+            <h5 style="color: var(--text-light); margin: 16px 0 8px; font-weight: 600;">Fabricantes Asiáticos:</h5>
+            <p style="opacity: 0.8; margin-bottom: 16px;">BYD, Ashok Leyland, UD Trucks, TATA Motors, FAW Trucks,
+                SW/TCH, Dongfeng Trucks, HOWO, ISUZU, Hyundai Trucks & Bus, Foton, Sitrak, TATA Daewoo, Hino</p>
+
+            <h5 style="color: var(--text-light); margin: 16px 0 8px; font-weight: 600;">Vehículos Comerciales
+                Norteamericanos:</h5>
+            <p style="opacity: 0.8; margin-bottom: 24px;">Kenworth, Peterbilt, Ford Commercial Vehicles, Brightdrop,
+                Proterra, DAF, Rivian, Paccar, Nikola, Chevrolet Commercial Vehicles</p>
+
+            <p style="font-weight: 500; border-top: 1px solid var(--border-light); padding-top: 16px;">Nuestro
+                compromiso con estos estándares nos permite entregar soluciones de automatización confiables y de clase
+                mundial.</p>
+        </div>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+
+</html>

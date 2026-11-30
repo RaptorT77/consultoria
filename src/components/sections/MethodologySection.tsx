@@ -5,7 +5,7 @@ import { Check, X, ShieldAlert, Clock, Users, Target, Activity } from 'lucide-re
 
 export const MethodologySection: React.FC = () => {
   return (
-    <section id="metodologia" className="py-20 md:py-28 bg-[#F2F5F8] border-b border-slate-200">
+    <section id="metodologia" className="py-20 md:py-28 bg-[#F8FAFC] border-b border-[#E5E5E5]">
       <Container>
         {/* Section Header */}
         <div className="max-w-3xl mb-16">
@@ -13,7 +13,7 @@ export const MethodologySection: React.FC = () => {
           <span className="text-xs font-bold uppercase tracking-widest text-brand-orange block mb-1">
             Garantía y Esquema Contractual
           </span>
-          <h2 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-[#051934] tracking-tight">
+          <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-[#111111] tracking-tight">
             Metodología de Trabajo y Turnaround
           </h2>
           <p className="mt-4 text-base sm:text-lg text-brand-slate leading-relaxed">
@@ -24,15 +24,15 @@ export const MethodologySection: React.FC = () => {
         {/* 3 Pillars of Service */}
         <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mb-12">
           {/* Pillar 1: Time & Team */}
-          <div className="bg-white p-6 sm:p-8 rounded-sm border border-slate-200 shadow-sm flex flex-col justify-between">
+          <div className="bg-white p-6 sm:p-8 rounded-sm border border-[#E5E5E5] shadow-sm flex flex-col justify-between hover:border-brand-orange transition-all duration-300">
             <div>
-              <div className="w-10 h-10 rounded-sm bg-[#F2F5F8] flex items-center justify-center text-brand-orange mb-4">
+              <div className="w-10 h-10 rounded-sm bg-black/5 flex items-center justify-center text-brand-orange mb-4">
                 <Clock className="w-5 h-5 text-brand-orange" />
               </div>
-              <h3 className="font-bold text-[#051934] text-lg mb-1">
+              <h3 className="font-bold text-[#111111] text-lg mb-1">
                 {TURNAROUND_SCOPE.duration}
               </h3>
-              <p className="text-xs font-semibold text-brand-steel mb-3">
+              <p className="text-xs font-bold text-gray-500 mb-3 uppercase tracking-wider">
                 Compromiso de permanencia en planta
               </p>
               <p className="text-xs sm:text-sm text-brand-slate leading-relaxed">
@@ -42,15 +42,15 @@ export const MethodologySection: React.FC = () => {
           </div>
 
           {/* Pillar 2: Specialized Crew */}
-          <div className="bg-white p-6 sm:p-8 rounded-sm border border-slate-200 shadow-sm flex flex-col justify-between">
+          <div className="bg-white p-6 sm:p-8 rounded-sm border border-[#E5E5E5] shadow-sm flex flex-col justify-between hover:border-brand-orange transition-all duration-300">
             <div>
-              <div className="w-10 h-10 rounded-sm bg-[#F2F5F8] flex items-center justify-center text-brand-steel mb-4">
-                <Users className="w-5 h-5 text-brand-steel" />
+              <div className="w-10 h-10 rounded-sm bg-black/5 flex items-center justify-center text-[#111111] mb-4">
+                <Users className="w-5 h-5 text-[#111111]" />
               </div>
-              <h3 className="font-bold text-[#051934] text-lg mb-1">
+              <h3 className="font-bold text-[#111111] text-lg mb-1">
                 {TURNAROUND_SCOPE.teamAllocation}
               </h3>
-              <p className="text-xs font-semibold text-brand-steel mb-3">
+              <p className="text-xs font-bold text-gray-500 mb-3 uppercase tracking-wider">
                 Dotación técnica integral en piso
               </p>
               <p className="text-xs sm:text-sm text-brand-slate leading-relaxed">
@@ -60,15 +60,15 @@ export const MethodologySection: React.FC = () => {
           </div>
 
           {/* Pillar 3: Warranty */}
-          <div className="bg-white p-6 sm:p-8 rounded-sm border-t-2 border-brand-orange border-slate-200 shadow-sm flex flex-col justify-between">
+          <div className="bg-white p-6 sm:p-8 rounded-sm border-t-2 border-brand-orange border-[#E5E5E5] shadow-sm flex flex-col justify-between hover:border-brand-orange transition-all duration-300">
             <div>
               <div className="w-10 h-10 rounded-sm bg-brand-orange/10 flex items-center justify-center text-brand-orange mb-4">
                 <Target className="w-5 h-5 text-brand-orange" />
               </div>
-              <h3 className="font-bold text-[#051934] text-lg mb-1">
+              <h3 className="font-bold text-[#111111] text-lg mb-1">
                 {TURNAROUND_SCOPE.guarantee}
               </h3>
-              <p className="text-xs font-semibold text-brand-orange mb-3">
+              <p className="text-xs font-bold text-brand-orange mb-3 uppercase tracking-wider">
                 Compromiso contractual por escrito
               </p>
               <p className="text-xs sm:text-sm text-brand-slate leading-relaxed">
@@ -79,8 +79,8 @@ export const MethodologySection: React.FC = () => {
         </div>
 
         {/* Detailed Scope: Included vs Not Included */}
-        <div className="bg-white rounded-sm border border-slate-200 shadow-sm overflow-hidden">
-          <div className="p-6 sm:p-8 bg-[#051934] text-white flex flex-col md:flex-row md:items-center justify-between gap-4">
+        <div className="bg-white rounded-sm border border-[#E5E5E5] shadow-sm overflow-hidden">
+          <div className="p-6 sm:p-8 bg-[#000000] text-white flex flex-col md:flex-row md:items-center justify-between gap-4 border-b border-[#222222]">
             <div>
               <span className="text-xs font-mono text-brand-orange tracking-widest uppercase block mb-1">
                 Alcance Operativo de la Propuesta
@@ -95,7 +95,7 @@ export const MethodologySection: React.FC = () => {
             </div>
           </div>
 
-          <div className="grid grid-cols-1 lg:grid-cols-2 divide-y lg:divide-y-0 lg:divide-x divide-slate-200">
+          <div className="grid grid-cols-1 lg:grid-cols-2 divide-y lg:divide-y-0 lg:divide-x divide-[#E5E5E5]">
             {/* Included */}
             <div className="p-6 sm:p-8">
               <div className="flex items-center gap-2 mb-4 text-emerald-700 font-bold text-base">

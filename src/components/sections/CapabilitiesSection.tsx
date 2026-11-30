@@ -13,7 +13,7 @@ export const CapabilitiesSection: React.FC = () => {
           <span className="text-xs font-bold uppercase tracking-widest text-brand-orange block mb-1">
             Recursos y Especialización
           </span>
-          <h2 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-[#051934] tracking-tight">
+          <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-[#111111] tracking-tight">
             Matriz de Fabricación, Ingeniería y Gestión de Planta
           </h2>
           <p className="mt-4 text-base sm:text-lg text-brand-slate leading-relaxed">
@@ -21,26 +21,26 @@ export const CapabilitiesSection: React.FC = () => {
           </p>
         </div>
 
-        {/* Capabilities Grid with Xosol-inspired Card Geometry */}
+        {/* Capabilities Grid with HCAA Card Geometry */}
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
           {CAPABILITIES_LIST.map((cap, idx) => (
             <div
               key={idx}
-              className="p-6 sm:p-7 bg-white rounded-sm border border-slate-200 shadow-sm hover:shadow-md hover:border-brand-steel/40 transition-all duration-300 flex flex-col justify-between"
+              className="p-6 sm:p-7 bg-white rounded-sm border border-[#E5E5E5] shadow-sm hover:shadow-xl hover:border-brand-orange transition-all duration-300 flex flex-col justify-between hover:-translate-y-1"
             >
               <div>
-                <div className="w-9 h-9 rounded-sm bg-[#F2F5F8] text-[#051934] flex items-center justify-center mb-4">
+                <div className="w-9 h-9 rounded-sm bg-black/5 text-[#111111] flex items-center justify-center mb-4">
                   <Wrench className="w-4 h-4 text-brand-orange" />
                 </div>
-                <h3 className="font-bold text-[#051934] text-base mb-2">
+                <h3 className="font-bold text-[#111111] text-base mb-2">
                   {cap.title}
                 </h3>
                 <p className="text-xs sm:text-sm text-brand-slate leading-relaxed">
                   {cap.description}
                 </p>
               </div>
-              <div className="mt-5 pt-3.5 border-t border-slate-100 flex items-center gap-2 text-xs text-[#051934] font-semibold">
-                <CheckCircle className="w-3.5 h-3.5 text-emerald-600" />
+              <div className="mt-5 pt-3.5 border-t border-[#E5E5E5] flex items-center gap-2 text-xs text-[#111111] font-bold">
+                <CheckCircle className="w-3.5 h-3.5 text-brand-orange" />
                 <span>Capacidad Verificada en PDF Pág. 5</span>
               </div>
             </div>

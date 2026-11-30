@@ -16,7 +16,7 @@ export const CaseStudySection: React.FC = () => {
           <span className="text-xs font-bold uppercase tracking-widest text-brand-orange block mb-1">
             Resultados Comprobados de Planta
           </span>
-          <h2 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-brand-navy tracking-tight">
+          <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-[#111111] tracking-tight">
             Turnaround Operativo: Línea 7 Volkswagen
           </h2>
           <p className="mt-4 text-base sm:text-lg text-brand-slate leading-relaxed">
@@ -26,11 +26,11 @@ export const CaseStudySection: React.FC = () => {
 
         {/* Highlight KPI Metric Cards */}
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 mb-12">
-          <div className="bg-brand-navy text-white p-6 rounded-sm shadow-md border-t-2 border-brand-orange">
+          <div className="bg-[#000000] text-white p-6 rounded-sm shadow-md border-t-2 border-brand-orange">
             <span className="text-[11px] text-brand-orange uppercase font-bold tracking-wider block mb-1">
               Incremento Productividad
             </span>
-            <div className="text-4xl font-extrabold text-brand-orange tracking-tight">
+            <div className="text-4xl font-bold text-brand-orange tracking-tight">
               {CASE_STUDY_VW.productivityIncrease}
             </div>
             <p className="text-xs text-gray-300 mt-2">
@@ -38,11 +38,11 @@ export const CaseStudySection: React.FC = () => {
             </p>
           </div>
 
-          <div className="bg-[#F8FAFC] p-6 rounded-sm border border-slate-200">
+          <div className="bg-white p-6 rounded-sm border border-[#E5E5E5] shadow-sm">
             <span className="text-[11px] text-brand-slate uppercase font-bold tracking-wider block mb-1">
               Volumen Estabilizado
             </span>
-            <div className="text-2xl sm:text-3xl font-extrabold text-brand-navy tracking-tight">
+            <div className="text-2xl sm:text-3xl font-bold text-[#111111] tracking-tight">
               {CASE_STUDY_VW.unitsDaily}
             </div>
             <p className="text-xs text-brand-slate mt-2">
@@ -50,11 +50,11 @@ export const CaseStudySection: React.FC = () => {
             </p>
           </div>
 
-          <div className="bg-[#F8FAFC] p-6 rounded-sm border border-slate-200">
+          <div className="bg-white p-6 rounded-sm border border-[#E5E5E5] shadow-sm">
             <span className="text-[11px] text-brand-slate uppercase font-bold tracking-wider block mb-1">
               Cobertura de Planta
             </span>
-            <div className="text-2xl sm:text-3xl font-extrabold text-brand-navy tracking-tight">
+            <div className="text-2xl sm:text-3xl font-bold text-[#111111] tracking-tight">
               24h x 7 Días
             </div>
             <p className="text-xs text-brand-slate mt-2">
@@ -62,11 +62,11 @@ export const CaseStudySection: React.FC = () => {
             </p>
           </div>
 
-          <div className="bg-[#F8FAFC] p-6 rounded-sm border border-slate-200">
+          <div className="bg-white p-6 rounded-sm border border-[#E5E5E5] shadow-sm">
             <span className="text-[11px] text-brand-slate uppercase font-bold tracking-wider block mb-1">
               Periodo Ejecutado
             </span>
-            <div className="text-lg font-bold text-brand-navy tracking-tight">
+            <div className="text-lg font-bold text-[#111111] tracking-tight">
               3 Sept - 10 Oct 2026
             </div>
             <p className="text-xs text-brand-slate mt-2">
@@ -115,16 +115,16 @@ export const CaseStudySection: React.FC = () => {
         {/* Tab 1: Diagram Antes vs Hoy */}
         {activeTab === 'comparativo' && (
           <div className="space-y-8 animate-fade-in">
-            <div className="bg-[#F8FAFC] p-4 sm:p-6 rounded-sm border border-slate-200 shadow-sm">
+            <div className="bg-[#F8FAFC] p-4 sm:p-6 rounded-sm border border-[#E5E5E5] shadow-sm">
               <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-4">
-                <span className="text-xs font-bold text-brand-navy uppercase tracking-wider">
+                <span className="text-xs font-bold text-[#111111] uppercase tracking-wider">
                   Diagrama de Estaciones: Línea 7 Volkswagen (3 Sept vs 10 Oct 2026)
                 </span>
-                <span className="text-xs font-mono bg-brand-navy/10 text-brand-navy px-2 py-0.5 rounded-sm self-start sm:self-auto">
+                <span className="text-xs font-mono bg-black/5 text-[#111111] px-2 py-0.5 rounded-sm self-start sm:self-auto font-semibold">
                   IMG-014 | PDF Pág. 6
                 </span>
               </div>
-              <div className="rounded-sm overflow-hidden border border-slate-200 bg-white">
+              <div className="rounded-sm overflow-hidden border border-[#E5E5E5] bg-white">
                 <TraceableImage
                   src={CASE_STUDY_VW.diagramImage}
                   alt="Diagrama de flujo de estaciones de Línea 7 Volkswagen comparando condiciones antes y hoy con aumento de productividad del 35%"

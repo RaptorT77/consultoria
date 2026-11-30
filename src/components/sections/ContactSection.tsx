@@ -45,7 +45,7 @@ export const ContactSection: React.FC = () => {
   };
 
   return (
-    <section id="contacto" className="py-20 md:py-28 bg-[#F2F5F8] border-b border-slate-200">
+    <section id="contacto" className="py-20 md:py-28 bg-[#F8FAFC] border-b border-[#E5E5E5]">
       <Container>
         {/* Section Header */}
         <div className="max-w-3xl mb-16">
@@ -53,7 +53,7 @@ export const ContactSection: React.FC = () => {
           <span className="text-xs font-bold uppercase tracking-widest text-brand-orange block mb-1">
             Enlace Técnico y Diagnóstico
           </span>
-          <h2 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-[#051934] tracking-tight">
+          <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-[#111111] tracking-tight">
             Agendar una Consulta Técnica de Planta
           </h2>
           <p className="mt-4 text-base sm:text-lg text-brand-slate leading-relaxed">
@@ -64,7 +64,7 @@ export const ContactSection: React.FC = () => {
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
           {/* Left Column: Direct Regional Hubs & Verified Contacts */}
           <div className="lg:col-span-5 space-y-6">
-            <div className="bg-[#051934] text-white p-8 rounded-sm shadow-xl border-t-4 border-brand-orange">
+            <div className="bg-[#000000] text-white p-8 rounded-sm shadow-xl border-t-4 border-brand-orange">
               <h3 className="text-2xl font-bold tracking-tight mb-2">Director Consulting Group</h3>
               <p className="text-xs text-brand-orange font-mono mb-6 pb-4 border-b border-white/10">
                 {SITE_METADATA.logoPlaceholder}

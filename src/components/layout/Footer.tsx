@@ -5,16 +5,16 @@ import { MapPin, Phone, Mail, Clock, ShieldCheck, ExternalLink } from 'lucide-re
 
 export const Footer: React.FC = () => {
   return (
-    <footer className="bg-brand-navy text-white border-t border-brand-steel/40 pt-16 pb-12">
+    <footer className="bg-[#000000] text-white border-t-2 border-brand-orange pt-16 pb-12">
       <Container>
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10 pb-12 border-b border-white/10">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10 pb-12 border-b border-[#222222]">
           {/* Column 1: Brand & Identity */}
           <div className="space-y-4">
             <div className="flex items-center gap-3">
-              <div className="w-9 h-9 rounded-sm bg-white/10 border border-white/20 flex items-center justify-center p-1">
+              <div className="w-9 h-9 rounded-sm bg-black border border-white/20 flex items-center justify-center p-1">
                 <svg viewBox="0 0 40 40" className="w-full h-full fill-none">
                   <circle cx="20" cy="20" r="14" stroke="#FFFFFF" strokeWidth="2.5" />
-                  <path d="M14 20h12M20 14v12" stroke="#E8721C" strokeWidth="3" strokeLinecap="round" />
+                  <path d="M14 20h12M20 14v12" stroke="#FE3800" strokeWidth="3" strokeLinecap="round" />
                 </svg>
               </div>
               <span className="font-bold text-lg tracking-tight">Director Consulting Group</span>

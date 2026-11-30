@@ -1,5 +1,20 @@
 # 12. Registro de Cambios (Changelog) - Director Consulting Group
 
+## Versión 3.0.0 (2026-11-30) - Alineación Visual con Referencia HCAA (https://www.hcaa.com.mx/)
+- **Autor:** Equipo de Arquitectura e Ingeniería Web.
+- **Referencia Visual:** `https://www.hcaa.com.mx/` (Hoja de estilo `style.css`).
+- **Referencia Documental:** PDF `20261112_JI&FIX OEM Manufacturing Solutions.pdf`.
+- **Entregables:**
+  - Auditoría técnica y extracción exhaustiva de design tokens desde `https://www.hcaa.com.mx/style.css` (`docs/design-reference-audit.md`).
+  - Implementación de la paleta oficial HCAA: Industrial Orange (`#FE3800`), Primary Hover (`#D93000`), Pure Black (`#000000`), Dark Text (`#111111`), Muted Text (`#666666`), Light Border (`#E5E5E5`), Dark Border (`#333333`).
+  - Integración de la tipografía Google Fonts `DM Sans` en pesos 400, 500 y 700 para toda la web.
+  - Rediseño del Header a cabecera de alto contraste blanco (`rgba(255,255,255,0.95)` con borde `#E5E5E5`) y navegación en texto `#111111` uppercase 700 con tracking `0.05em`.
+  - Adaptación de botones con variantes primarias `#FE3800` y ghost white sobre fondo oscuro.
+  - Tarjetas de servicio y liderazgo con elevación suave al hover (`transform: translateY(-5px); border-color: #FE3800`).
+  - Modal dark con fondo `#000000` y borde técnico `#333333`.
+  - Footer negro puro (`#000000`) con línea superior `2px solid #FE3800`.
+  - Preservación íntegra del 100% de textos, datos, imágenes y trazabilidad del PDF.
+
 ## Versión 2.1.0 (2026-11-30) - Corrección de Rutas de Activos y Optimización de Distribución en Pantalla
 - **Autor:** Equipo de Arquitectura e Ingeniería Web.
 - **Entregables:**
