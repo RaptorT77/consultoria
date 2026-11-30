@@ -1,6 +1,7 @@
 import React from 'react';
 import { Container } from './Container';
 import { SITE_METADATA } from '../../content/siteData';
+import { getAssetUrl } from '../../utils/assetUrl';
 import { MapPin, Phone, Mail, Clock, ShieldCheck, ExternalLink } from 'lucide-react';
 
 export const Footer: React.FC = () => {
@@ -10,18 +11,14 @@ export const Footer: React.FC = () => {
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10 pb-12 border-b border-[#222222]">
           {/* Column 1: Brand & Identity */}
           <div className="space-y-4">
-            <div className="flex items-center gap-3">
-              <div className="w-9 h-9 rounded-sm bg-black border border-white/20 flex items-center justify-center p-1">
-                <svg viewBox="0 0 40 40" className="w-full h-full fill-none">
-                  <circle cx="20" cy="20" r="14" stroke="#FFFFFF" strokeWidth="2.5" />
-                  <path d="M14 20h12M20 14v12" stroke="#FE3800" strokeWidth="3" strokeLinecap="round" />
-                </svg>
-              </div>
-              <span className="font-bold text-lg tracking-tight">Director Consulting Group</span>
+            <div className="mb-3">
+              <img
+                src={getAssetUrl(SITE_METADATA.logoDarkUrl)}
+                alt="Director Consulting Group"
+                className="h-12 w-auto max-w-[220px] object-contain"
+                loading="lazy"
+              />
             </div>
-            <p className="text-[11px] text-gray-300 font-mono bg-white/5 p-2 rounded-sm border border-white/10">
-              {SITE_METADATA.logoPlaceholder}
-            </p>
             <p className="text-sm text-gray-300 leading-relaxed">
               Consultoría B2B especializada en transformación operativa, mejora de desempeño, turnaround industrial, automatización y resolución de problemas técnicos para empresas manufactureras.
             </p>

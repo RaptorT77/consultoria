@@ -5,6 +5,19 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [3.2.0] - 2026-11-30
+
+### Added
+- **Official Brand Logo Integration:**
+  - Integrated official Director Consulting Group brand identity featuring the stylized interlocking "D" and industrial cogwheel emblem with engineering navy and bronze gradients.
+  - Generated full suite of high-resolution, anti-aliased brand assets in `public/images/brand/`:
+    - `logo_horizontal_transparent.png`: Balanced horizontal lockup for the Navigation Header (`Header.tsx`), sized harmoniously at `h-10 sm:h-12`.
+    - `logo_horizontal_dark_mode.png`: High-contrast dark mode lockup for the Footer (`Footer.tsx`) and Contact Hub (`ContactSection.tsx`).
+    - `logo_stacked.png` and `logo_stacked_transparent.png`: High-resolution vertical lockup for social cards and documentation.
+    - `logo_emblem.png`: Standalone icon mark.
+    - `favicon.png`, `favicon-32x32.png`, `favicon-64x64.png`, and `apple-touch-icon.png` (180x180): High-DPI browser tab icons and touch icons.
+  - Replaced temporary logo placeholders and generic SVG marks with the official corporate identity.
+
 ## [3.1.0] - 2026-11-30
 
 ### Added

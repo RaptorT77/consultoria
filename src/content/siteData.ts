@@ -3,6 +3,12 @@ import { ServiceItem, TeamMember, CaseStudy, TurnaroundScope } from '../types';
 export const SITE_METADATA = {
   brandName: 'Director Consulting Group',
   logoPlaceholder: '[Insertar logotipo oficial de Director Consulting Group]',
+  logoUrl: 'images/brand/logo_horizontal_transparent.png',
+  logoDarkUrl: 'images/brand/logo_horizontal_dark_mode.png',
+  logoStackedUrl: 'images/brand/logo_stacked_transparent.png',
+  logoStackedWhiteUrl: 'images/brand/logo_stacked.png',
+  logoEmblemUrl: 'images/brand/logo_emblem.png',
+  logoEmblemDarkUrl: 'images/brand/logo_emblem_dark_mode.png',
   tagline: 'INNOVATIVE ENGINEERING SOLUTIONS, Focus on metric improvement, guaranteed!',
   subTagline: 'We track improvements and deliver!',
   description: 'Director Consulting Group es una firma de consultoría en ingeniería multidisciplinaria orientada a la transformación operativa, turnaround industrial y mejora de desempeño garantizado para empresas manufactureras.',

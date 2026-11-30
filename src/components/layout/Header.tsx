@@ -3,6 +3,7 @@ import { Menu, X, ChevronRight, PhoneCall } from 'lucide-react';
 import { Container } from './Container';
 import { Button } from '../ui/Button';
 import { SITE_METADATA } from '../../content/siteData';
+import { getAssetUrl } from '../../utils/assetUrl';
 
 export const Header: React.FC = () => {
   const [isScrolled, setIsScrolled] = useState(false);
@@ -44,31 +45,23 @@ export const Header: React.FC = () => {
     >
       <Container>
         <div className="flex items-center justify-between">
-          {/* Brand Logo & Formal Name */}
+          {/* Official Brand Logo */}
           <a
             href="#inicio"
             onClick={(e) => {
               e.preventDefault();
               handleNavClick('#inicio');
             }}
-            className="flex items-center gap-3 group focus:outline-none focus:ring-2 focus:ring-brand-orange rounded-sm px-1 py-0.5"
+            className="flex items-center group focus:outline-none focus:ring-2 focus:ring-brand-orange rounded-sm py-0.5"
             aria-label="Director Consulting Group - Inicio"
           >
-            {/* Minimal Logo Mark */}
-            <div className="w-10 h-10 rounded-sm bg-black border border-black flex items-center justify-center p-1.5 transition-colors group-hover:border-brand-orange">
-              <svg viewBox="0 0 40 40" className="w-full h-full fill-none" aria-hidden="true">
-                <circle cx="20" cy="20" r="14" stroke="#FFFFFF" strokeWidth="2.5" strokeDasharray="4 2" />
-                <path d="M14 20h12M20 14v12" stroke="#FE3800" strokeWidth="3" strokeLinecap="round" />
-              </svg>
-            </div>
-            <div>
-              <span className="block text-[#111111] font-bold text-lg tracking-tight leading-tight group-hover:text-brand-orange transition-colors">
-                Director Consulting Group
-              </span>
-              <span className="block text-[10px] text-gray-500 font-mono tracking-wider uppercase">
-                {SITE_METADATA.logoPlaceholder}
-              </span>
-            </div>
+            <img
+              src={getAssetUrl(SITE_METADATA.logoUrl)}
+              alt="Director Consulting Group - Innovative Engineering Solutions"
+              className="h-10 sm:h-12 w-auto max-w-[220px] sm:max-w-[260px] object-contain transition-transform duration-200 group-hover:scale-[1.02]"
+              loading="eager"
+            />
+            <span className="sr-only">Director Consulting Group</span>
           </a>
 
           {/* Desktop Navigation */}

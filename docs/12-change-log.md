@@ -1,5 +1,17 @@
 # 12. Registro de Cambios (Changelog) - Director Consulting Group
 
+## Versión 3.2.0 (2026-11-30) - Integración del Logotipo Oficial de Director Consulting Group
+- **Autor:** Equipo de Arquitectura e Ingeniería Web.
+- **Entregables:**
+  - Integración de la identidad visual oficial con isotipo de engrane e inicial estilizada "D" en gradientes azul acero y bronce metalizado.
+  - Generación de suite completa de activos en `public/images/brand/`:
+    - `logo_horizontal_transparent.png`: Versión apaisada armónica para Header (`Header.tsx`) a altura adaptativa `h-10 sm:h-12`.
+    - `logo_horizontal_dark_mode.png`: Versión de alto contraste para superficies oscuras en Footer (`Footer.tsx`) y Hub de Contacto (`ContactSection.tsx`).
+    - `logo_stacked.png`: Versión vertical original completa.
+    - `logo_emblem.png`: Isotipo independiente.
+    - Favicons e iconos táctiles en `public/` (`favicon.png`, `favicon-32x32.png`, `apple-touch-icon.png`).
+  - Sustitución de todos los marcadores provisionales y SVGs genéricos por el logotipo corporativo oficial.
+
 ## Versión 3.1.0 (2026-11-30) - Desagregación y Organización Armoniosa de Logotipos de Clientes
 - **Autor:** Equipo de Arquitectura e Ingeniería Web.
 - **Referencia Documental:** PDF `20261112_JI&FIX OEM Manufacturing Solutions.pdf` (Pág. 2, `IMG-003`).

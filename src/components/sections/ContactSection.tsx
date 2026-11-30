@@ -2,6 +2,7 @@ import React, { useState } from 'react';
 import { Container } from '../layout/Container';
 import { Button } from '../ui/Button';
 import { SITE_METADATA } from '../../content/siteData';
+import { getAssetUrl } from '../../utils/assetUrl';
 import { MapPin, Mail, Clock, Send, CheckCircle2, ShieldCheck } from 'lucide-react';
 
 export const ContactSection: React.FC = () => {
@@ -65,10 +66,17 @@ export const ContactSection: React.FC = () => {
           {/* Left Column: Direct Regional Hubs & Verified Contacts */}
           <div className="lg:col-span-5 space-y-6">
             <div className="bg-[#000000] text-white p-8 rounded-sm shadow-xl border-t-4 border-brand-orange">
-              <h3 className="text-2xl font-bold tracking-tight mb-2">Director Consulting Group</h3>
-              <p className="text-xs text-brand-orange font-mono mb-6 pb-4 border-b border-white/10">
-                {SITE_METADATA.logoPlaceholder}
-              </p>
+              <div className="mb-6 pb-6 border-b border-white/10">
+                <img
+                  src={getAssetUrl(SITE_METADATA.logoDarkUrl)}
+                  alt="Director Consulting Group"
+                  className="h-12 w-auto max-w-[220px] object-contain mb-2"
+                  loading="lazy"
+                />
+                <span className="text-xs text-gray-400 block font-sans">
+                  Firma de Consultoría en Ingeniería Multidisciplinaria
+                </span>
+              </div>
 
               <div className="space-y-6 text-sm">
                 <div className="flex items-start gap-3.5">
